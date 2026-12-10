@@ -8,6 +8,7 @@ const E = await import(path.join(here, '../docs/engine.js'));
 const which = process.argv[2] || 'all';
 const par = Number(process.argv[3] || 4);
 const unis = JSON.parse(fs.readFileSync(path.join(here, 'universities.json'), 'utf8')).filter(u => which === 'all' || u.split === which);
+if (process.argv[4] === 'reverse') unis.reverse(); // a second process can work from the other end
 const outDir = path.join(here, '../results/census');
 fs.mkdirSync(outDir, { recursive: true });
 const keepTxt = t => (/^v=spf1/i.test(t) ? t.slice(0, 300) : null);
@@ -16,7 +17,7 @@ async function one(u) {
   const file = path.join(outDir, `${u.domain}.json`);
   if (fs.existsSync(file)) return;
   const t0 = Date.now();
-  const r = await E.scan(u.domain, { concurrency: 10 });
+  const r = await E.scan(u.domain, { concurrency: 10, withAge: false }); // dates come later from enrich_rdap.mjs, only for names that need them
   const live = r.results.filter(x => x.live).map(x => ({
     name: x.name, display: x.display, kind: x.kind, sub: x.sub, how: x.how, a: x.a, mx: x.mx.map(m => m.host), ns: x.ns,
     spf: x.txt.map(keepTxt).filter(Boolean), cls: x.cls, reasons: x.reasons, intent: x.intent, tier: x.tier,

@@ -3,7 +3,9 @@
 // node analysis/sample_and_fetch.mjs  -> eval/heldout_sample.json (+ eval/heldout_evidence.json)
 import fs from 'node:fs';
 import path from 'node:path';
-import { execFileSync } from 'node:child_process';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+const run = promisify(execFile);
 import { fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const E = await import(path.join(here, '../docs/engine.js'));
@@ -22,11 +24,12 @@ fs.writeFileSync(path.join(here, '../eval/heldout_sample.json'), JSON.stringify(
 console.log(meta);
 // evidence
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
-function fetchOne(name) {
+async function fetchOne(name) {
   for (const scheme of ['https', 'http']) {
     try {
-      const out = execFileSync('curl', ['-sSL', '-k', '--max-redirs', '4', '-m', '8', '--max-filesize', '400000', '-A', UA,
-        '-w', '\n__META__%{http_code} %{url_effective}', `${scheme}://${name}/`], { encoding: 'latin1', maxBuffer: 2e6, stdio: ['ignore', 'pipe', 'ignore'] });
+      const { stdout: out } = await run('curl', ['-sSL', '-k', '--max-redirs', '4', '-m', '8', '--max-filesize', '400000', '-A', UA,
+        '-w', '\n__META__%{http_code} %{url_effective}', `${scheme}://${name}/`], { encoding: 'latin1', maxBuffer: 2e6 }).catch(e => ({ stdout: e.stdout || '' }));
+      if (!out.includes('__META__')) continue;
       const [body, m] = out.split('\n__META__');
       const [code, finalUrl] = m.trim().split(' ');
       if (code === '000') continue;
@@ -39,8 +42,10 @@ function fetchOne(name) {
   }
   return { code: 0, finalUrl: '', title: '', refresh: '', text: '', hasPassword: false };
 }
-const evidence = [];
-let i = 0;
-for (const s of sample) { i++; evidence.push({ id: s.id, school: s.school, schoolDomain: s.schoolDomain, name: s.name, ...fetchOne(s.name) }); if (i % 25 === 0) console.log('fetched', i); }
+const evidence = new Array(sample.length);
+let i = 0, fin = 0;
+await Promise.all(Array.from({ length: 12 }, async () => { while (i < sample.length) { const k = i++; const s = sample[k];
+  evidence[k] = { id: s.id, school: s.school, schoolDomain: s.schoolDomain, name: s.name, ...(await fetchOne(s.name)) };
+  if (++fin % 50 === 0) console.log('fetched', fin); } }));
 fs.writeFileSync(path.join(here, '../eval/heldout_evidence.json'), JSON.stringify(evidence, null, 1));
 console.log('evidence', evidence.length);

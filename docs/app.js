@@ -144,8 +144,11 @@ function nextQuestion() {
     const right = b.dataset.o === realOpt;
     if (right) q.score++;
     document.querySelectorAll('.opt').forEach(x => { x.disabled = true; x.classList.add(x.dataset.o === realOpt ? 'right' : 'wrong'); });
-    const owner = registrable(b.dataset.o);
-    $('#quiz-fb').innerHTML = `${right ? 'Correct.' : 'Not quite.'} <code>${esc(b.dataset.o)}</code> is owned by <strong>${esc(owner)}</strong>${right ? '' : ' — it exists in DNS today, but it is not the school'}. <button type="button" id="next">Next</button>`;
+    if (!right) b.classList.add('picked');
+    const real = q.real;
+    $('#quiz-fb').innerHTML = right
+      ? `Correct. <code>${esc(b.dataset.o)}</code> ends in <strong>${esc(real)}</strong>, so the school owns it. <button type="button" id="next">Next</button>`
+      : `Not quite. <code>${esc(defang(b.dataset.o))}</code> exists in DNS today, but its owner is <strong>${esc(defang(registrable(b.dataset.o)))}</strong>, not the school. Only addresses that end in <strong>${esc(real)}</strong> belong to it — here, <code>${esc(realOpt)}</code>. <button type="button" id="next">Next</button>`;
     $('#next').onclick = () => { q.round++; nextQuestion(); };
     $('#next').focus();
   }));
@@ -166,3 +169,11 @@ function renderCensus(c) {
   draw('');
   $('#census-filter').addEventListener('input', e => draw(e.target.value.trim().toLowerCase()));
 }
+
+// ---------- measured accuracy ----------
+fetch('data/eval_summary.json').then(r => r.json()).then(e => {
+  const rows = e.rows.map(r => `<tr><td>${esc(r.method)}</td><td>${r.flaggedPerSchool.toFixed(1)}</td><td>${(100 * r.precision).toFixed(0)}%</td><td>${(100 * r.recall).toFixed(0)}%</td></tr>`).join('');
+  $('#acc-table').innerHTML = `<table><thead><tr><th>Method</th><th>Warnings per school</th><th>Precision</th><th>Recall</th></tr></thead><tbody>${rows}</tbody></table>
+    <p class="limits">${esc(e.note)}</p>`;
+  if (e.freezeCommit) $('#freeze-commit').textContent = e.freezeCommit;
+}).catch(() => { $('#acc-table').textContent = 'Evaluation file missing.'; });

@@ -38,5 +38,13 @@ const out = {
   broad: { positive: 'SUSPECT or PARKED (not the school, not an unrelated owner)', ...evalFor(l => l === 'SUSPECT' || l === 'PARKED') },
   byStratum: Object.fromEntries(['warn', 'other'].map(t => [t, S.sample.filter(s => s.stratum === t).reduce((a, s) => { const k = lab[s.id] || 'MISSING'; a[k] = (a[k] || 0) + 1; return a; }, {})])),
 };
+const nSchools = fs.readdirSync(path.join(here, '../results/census')).map(f => JSON.parse(fs.readFileSync(path.join(here, '../results/census', f), 'utf8'))).filter(r => r.split === 'heldout').length;
+out.heldoutSchools = nSchools;
+out.freezeCommit = process.env.FREEZE_COMMIT || null;
 fs.writeFileSync(path.join(here, '../results/heldout_eval.json'), JSON.stringify(out, null, 1));
+fs.writeFileSync(path.join(here, '../docs/data/eval_summary.json'), JSON.stringify({
+  freezeCommit: out.freezeCommit,
+  rows: out.primary.rows.map(r => ({ method: r.method, flaggedPerSchool: r.flaggedEst / nSchools, precision: r.precision, recall: r.recall })),
+  note: `Positive = a look-alike whose page is aimed at the school or its students (blind label SUSPECT). ${S.sample.length} labelled names from ${nSchools} held-out schools, stratified (${n.warn} from "warn first", ${n.other} from the rest) and re-weighted to the ${N.warn + N.other} live look-alikes. Names with no web page count as not suspect, which lowers every method's precision equally.`,
+}));
 console.log(JSON.stringify(out, null, 1));

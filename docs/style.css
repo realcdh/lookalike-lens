@@ -64,3 +64,5 @@ table { border-collapse: collapse; width: 100%; font-size: 14px; margin-top: 8px
 .foot { color: var(--muted); font-size: 14px; padding: 30px 20px 50px; }
 @media (max-width: 760px) { .cards { grid-template-columns: repeat(2, 1fr); } .grid2, .opts { grid-template-columns: 1fr; } nav a { margin-left: 10px; } .bar-row { grid-template-columns: 110px 1fr 90px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } #bar-fill { transition: none; } }
+.acc table td:nth-child(n+2), .acc table th:nth-child(n+2) { text-align: right; font-variant-numeric: tabular-nums; }
+.opt.picked { opacity: 1; border-color: var(--warn); background: #fdecea; }
