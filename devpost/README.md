@@ -57,7 +57,7 @@ One input box, four plain-English buckets, and a "why" line on every row. Every 
 ## Challenges
 
 - **Short school names collide with real words.** `uni.com`, `url.com` and `vnl.com` all showed up on the dev half, so I dropped look-alike letter pairs such as n/r and b/d and made typos of short names "weak".
-- **Parked pages look like live sites to DNS.** 79 of the 150 sampled "warn first" names were parked or for sale. I tried treating IPs shared by many schools' look-alikes as parking. It also dropped one page labelled as aimed at a school, so I left it out.
+- **Parked pages look like live sites to DNS.** 79 of the 150 sampled "warn first" names were parked or for sale. I tried treating IPs shared by many schools' look-alikes as parking. It removed 32 parked pages but also one page labelled as aimed at a school, so I left it out.
 - **My first labelling run was wrong.** Pages were decoded as Latin-1, so a Chinese spam page copying Penn State came out as gibberish and was still labelled. I fixed the decoding, re-fetched the same 300 names and labelled them again with two labellers.
 - `.co`, `.io`, `.me` and `.us` have no RDAP server in the IANA bootstrap, so they show no registration date.
 
