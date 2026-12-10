@@ -1,0 +1,1505 @@
+{
+ "labeller": "blind labeller B (Claude Opus), evidence-only, guide v2, 2026-12-10",
+ "labels": [
+  {
+   "id": 1,
+   "label": "PARKED",
+   "why": "200 response with empty title and no visible text"
+  },
+  {
+   "id": 2,
+   "label": "PARKED",
+   "why": "\"THIS DOMAIN NAME IS FOR SALE jobsvt.com\""
+  },
+  {
+   "id": 3,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 4,
+   "label": "UNRELATED",
+   "why": "\"pika show App Overview and Android Streaming Features\""
+  },
+  {
+   "id": 5,
+   "label": "PARKED",
+   "why": "Empty page with refresh to \"defaultsite\" server placeholder"
+  },
+  {
+   "id": 6,
+   "label": "UNRELATED",
+   "why": "\"The University of Kansas\" home page, another university"
+  },
+  {
+   "id": 7,
+   "label": "UNRELATED",
+   "why": "\"vu.edu link shortener | Vanderbilt University\", another university"
+  },
+  {
+   "id": 8,
+   "label": "UNRELATED",
+   "why": "Turkish portal: \"EĞİTİM EMLAK TEDARİK ZİNCİRİ\" AI assistant tools"
+  },
+  {
+   "id": 9,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 10,
+   "label": "PARKED",
+   "why": "\"Aftermarket.com | CSF.com is for sale\""
+  },
+  {
+   "id": 11,
+   "label": "PARKED",
+   "why": "\"apus.education — Buy this expired domain\""
+  },
+  {
+   "id": 12,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 13,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 14,
+   "label": "UNRELATED",
+   "why": "\"PAY-NOVA – Le meilleur logiciel de facturation gratuit\""
+  },
+  {
+   "id": 15,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 16,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 17,
+   "label": "UNRELATED",
+   "why": "\"Welcome to ESF\" — another college's home page"
+  },
+  {
+   "id": 18,
+   "label": "UNREADABLE",
+   "why": "403 \"Checking Your Request... Enable JavaScript\" challenge only"
+  },
+  {
+   "id": 19,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 20,
+   "label": "PARKED",
+   "why": "Redirects to hugedomains.com domain_profile sale page"
+  },
+  {
+   "id": 21,
+   "label": "PARKED",
+   "why": "\"Parking Page ... Is this your domain?\""
+  },
+  {
+   "id": 22,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 23,
+   "label": "TARGETS_STUDENTS",
+   "why": "\"Independent. Not Capella University\" second-opinion for applicants"
+  },
+  {
+   "id": 24,
+   "label": "PARKED",
+   "why": "Redirects to atom.com/name/Ohik domain marketplace"
+  },
+  {
+   "id": 25,
+   "label": "PARKED",
+   "why": "\"Coming Soon ... We're under construction\""
+  },
+  {
+   "id": 26,
+   "label": "PARKED",
+   "why": "\"astate.com This domain is coming soon\""
+  },
+  {
+   "id": 27,
+   "label": "UNREADABLE",
+   "why": "Only \"Проверка\" check page on libsafe.net"
+  },
+  {
+   "id": 28,
+   "label": "UNREADABLE",
+   "why": "Only \"Contact us for any business inquiries\" form"
+  },
+  {
+   "id": 29,
+   "label": "UNRELATED",
+   "why": "\"Find Local Ohio Jobs\" job board, no university mention"
+  },
+  {
+   "id": 30,
+   "label": "OWN",
+   "why": "Meta refresh \"Weiterleitung\" to pll.harvard.edu, school's domain"
+  },
+  {
+   "id": 31,
+   "label": "UNRELATED",
+   "why": "GoFundMe \"Support Phoenix: Colic Emergency & Cancer Scare\""
+  },
+  {
+   "id": 32,
+   "label": "PARKED",
+   "why": "\"404 没有这个页面或者出错了\" error page"
+  },
+  {
+   "id": 33,
+   "label": "UNRELATED",
+   "why": "\"PAYNU | Planned payment platform\", pre-launch payments"
+  },
+  {
+   "id": 34,
+   "label": "UNRELATED",
+   "why": "Ends on sfsu.edu, a different university"
+  },
+  {
+   "id": 35,
+   "label": "PARKED",
+   "why": "\"ucssb.com ... Premium domain · For sale\""
+  },
+  {
+   "id": 36,
+   "label": "PARKED",
+   "why": "\"Coming Soon hr-liberty.com We're under construction\""
+  },
+  {
+   "id": 37,
+   "label": "PARKED",
+   "why": "Generic parking title \"utkit 자료와 정보\" only"
+  },
+  {
+   "id": 38,
+   "label": "UNRELATED",
+   "why": "\"Secure Shield Consulting | Cybersecurity ... in Tunisia\""
+  },
+  {
+   "id": 39,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 40,
+   "label": "PARKED",
+   "why": "\"mailuc.com for sale | Spaceship.com\""
+  },
+  {
+   "id": 41,
+   "label": "PARKED",
+   "why": "\"403 Forbidden nginx\" server error page"
+  },
+  {
+   "id": 42,
+   "label": "UNRELATED",
+   "why": "RCCD district site, another college district"
+  },
+  {
+   "id": 43,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 44,
+   "label": "OWN",
+   "why": "Redirects to www.sfsu.edu, the school's real domain"
+  },
+  {
+   "id": 45,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 46,
+   "label": "PARKED",
+   "why": "\"Cold.com is available\" on NameBrokers"
+  },
+  {
+   "id": 47,
+   "label": "UNRELATED",
+   "why": "\"CanvasNU\" template site with login, never names National University"
+  },
+  {
+   "id": 48,
+   "label": "PARKED",
+   "why": "\"Index of /\" empty directory listing"
+  },
+  {
+   "id": 49,
+   "label": "PARKED",
+   "why": "\"Nu.app – Premium Domain\" asking price $114,999"
+  },
+  {
+   "id": 50,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 51,
+   "label": "UNRELATED",
+   "why": "Japanese nutrition support: \"栄養ケアとカルチャー教室のご案内\""
+  },
+  {
+   "id": 52,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 53,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 54,
+   "label": "UNRELATED",
+   "why": "\"Phoenix Project Fitness Portal\", fitness site not the university"
+  },
+  {
+   "id": 55,
+   "label": "UNREADABLE",
+   "why": "403 \"Just a moment... Enable JavaScript\" challenge only"
+  },
+  {
+   "id": 56,
+   "label": "UNRELATED",
+   "why": "SurveySparrow \"Untying the Knots of the Heart - Scholarship Form\", no UTK"
+  },
+  {
+   "id": 57,
+   "label": "PARKED",
+   "why": "\"404 Not Found 404 Site not configured\""
+  },
+  {
+   "id": 58,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 59,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 60,
+   "label": "UNRELATED",
+   "why": "\"SC Edu: Simple School Management. Built for Nigeria.\""
+  },
+  {
+   "id": 61,
+   "label": "PARKED",
+   "why": "ww38 parking host, page shows only \"0hio.com\""
+  },
+  {
+   "id": 62,
+   "label": "PARKED",
+   "why": "\"Your domain is expired. Renew the domain\""
+  },
+  {
+   "id": 63,
+   "label": "UNRELATED",
+   "why": "Indonesian school-management app \"Eduku ... Kelola seluruh kegiatan sekolah\""
+  },
+  {
+   "id": 64,
+   "label": "TARGETS_STUDENTS",
+   "why": "\"Independent consulting service. Not affiliated with ... UC Berkeley\""
+  },
+  {
+   "id": 65,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 66,
+   "label": "PARKED",
+   "why": "ww17 parking host, only \"Do Not Sell or Share\" text"
+  },
+  {
+   "id": 67,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 68,
+   "label": "PARKED",
+   "why": "\"403 Forbidden nginx\" server error page"
+  },
+  {
+   "id": 69,
+   "label": "PARKED",
+   "why": "\"Coming Soon gatech-edu.com We're under construction\""
+  },
+  {
+   "id": 70,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 71,
+   "label": "PARKED",
+   "why": "\"ConnectYourDomain Error | Wix.com\" hosting error"
+  },
+  {
+   "id": 72,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 73,
+   "label": "UNRELATED",
+   "why": "Redirects to \"Eurofins QTA, Inc.\" testing company page"
+  },
+  {
+   "id": 74,
+   "label": "PARKED",
+   "why": "Redirect to nocchamber.com yields empty page"
+  },
+  {
+   "id": 75,
+   "label": "PARKED",
+   "why": "\"GUU.com is For Sale ($249,000)\""
+  },
+  {
+   "id": 76,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 77,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 78,
+   "label": "PARKED",
+   "why": "\"Nu Help ... Launching Soon\" placeholder"
+  },
+  {
+   "id": 79,
+   "label": "PARKED",
+   "why": "au.edu returns 200 with empty page"
+  },
+  {
+   "id": 80,
+   "label": "PARKED",
+   "why": "\"502 Bad Gateway nginx\" server error"
+  },
+  {
+   "id": 81,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 82,
+   "label": "PARKED",
+   "why": "\"404 Page not found ... couldn't find the website\""
+  },
+  {
+   "id": 83,
+   "label": "UNREADABLE",
+   "why": "Only \"Loading...\" shown"
+  },
+  {
+   "id": 84,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 85,
+   "label": "PARKED",
+   "why": "\"has been recently registered with namecheap.com\""
+  },
+  {
+   "id": 86,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 87,
+   "label": "UNREADABLE",
+   "why": "Chinese \"正在进行安全检测\" security check, click to continue"
+  },
+  {
+   "id": 88,
+   "label": "PARKED",
+   "why": "\"Domain name ... is for sale - Limited offer USD 685000\""
+  },
+  {
+   "id": 89,
+   "label": "PARKED",
+   "why": "301 response with empty page"
+  },
+  {
+   "id": 90,
+   "label": "PARKED",
+   "why": "\"Your domain is expired. Renew the domain\""
+  },
+  {
+   "id": 91,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 92,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 93,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 94,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 95,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 96,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 97,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 98,
+   "label": "UNRELATED",
+   "why": "\"VerifyNova — Building Africa's trusted digital public infrastructure\""
+  },
+  {
+   "id": 99,
+   "label": "UNRELATED",
+   "why": "\"NOV Global Energy Services | Oilfield Equipment\""
+  },
+  {
+   "id": 100,
+   "label": "PARKED",
+   "why": "\"ttu.org This domain is coming soon\""
+  },
+  {
+   "id": 101,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 102,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 103,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 104,
+   "label": "UNRELATED",
+   "why": "Ukrainian \"Бібліотека документів. Служба підтримки ПВУ III\" support portal"
+  },
+  {
+   "id": 105,
+   "label": "PARKED",
+   "why": "\"has been recently registered with namecheap.com\""
+  },
+  {
+   "id": 106,
+   "label": "UNRELATED",
+   "why": "\"TeamPAY - Bests Growtopia Team\" game trading site"
+  },
+  {
+   "id": 107,
+   "label": "PARKED",
+   "why": "Redirect to Domain Cost Club registrar \"At-Cost Domain Pricing\""
+  },
+  {
+   "id": 108,
+   "label": "UNRELATED",
+   "why": "Russian \"VIP-КЛУБ KENT CASINO\" gambling site"
+  },
+  {
+   "id": 109,
+   "label": "UNREADABLE",
+   "why": "500 \"安全跳转页面 ... 正在校验网络\" interstitial only"
+  },
+  {
+   "id": 110,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 111,
+   "label": "PARKED",
+   "why": "\"The domain name Uatk.com is for sale\""
+  },
+  {
+   "id": 112,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 113,
+   "label": "UNRELATED",
+   "why": "\"SZC Maribor – električni mopedi E-Cruiser\" scooter shop"
+  },
+  {
+   "id": 114,
+   "label": "IMPERSONATES",
+   "why": "Cloned campus nav \"Login Portal ... Directory Calendars Map\" under spam title"
+  },
+  {
+   "id": 115,
+   "label": "PARKED",
+   "why": "\"has been recently registered with namecheap.com\""
+  },
+  {
+   "id": 116,
+   "label": "PARKED",
+   "why": "\"Site Not Configured\" WP Engine 404"
+  },
+  {
+   "id": 117,
+   "label": "UNRELATED",
+   "why": "\"IVYTECH IT - Innovative Technology Solutions\" IT business"
+  },
+  {
+   "id": 118,
+   "label": "PARKED",
+   "why": "Generic parking title \"secure nova 자료와 정보\" only"
+  },
+  {
+   "id": 119,
+   "label": "PARKED",
+   "why": "\"Parked Domain name on Hostinger DNS system\""
+  },
+  {
+   "id": 120,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 121,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 122,
+   "label": "PARKED",
+   "why": "OVHcloud \"Site en construction\" placeholder"
+  },
+  {
+   "id": 123,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 124,
+   "label": "PARKED",
+   "why": "\"Index of /\" empty LiteSpeed listing"
+  },
+  {
+   "id": 125,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 126,
+   "label": "PARKED",
+   "why": "\"sanbac.com for sale | Spaceship.com\""
+  },
+  {
+   "id": 127,
+   "label": "UNRELATED",
+   "why": "\"UCI - Unión Créditos Inmobiliarios\" Spanish mortgage lender"
+  },
+  {
+   "id": 128,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 129,
+   "label": "PARKED",
+   "why": "\"UZC.COM - For Sale\" on Saw.com"
+  },
+  {
+   "id": 130,
+   "label": "UNRELATED",
+   "why": "\"Saddleback IT: Where Technology Meets Trust\" business IT, no college"
+  },
+  {
+   "id": 131,
+   "label": "PARKED",
+   "why": "Redirects to hugedomains.com domain_profile sale page"
+  },
+  {
+   "id": 132,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 133,
+   "label": "PARKED",
+   "why": "Redirects to sedo.com domain sales lander"
+  },
+  {
+   "id": 134,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 135,
+   "label": "PARKED",
+   "why": "Ad-feed redirect returning \"Missing Backfil URL\""
+  },
+  {
+   "id": 136,
+   "label": "PARKED",
+   "why": "\"Coming Soon myusc.com We're under construction\""
+  },
+  {
+   "id": 137,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 138,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 139,
+   "label": "PARKED",
+   "why": "301 response with empty page"
+  },
+  {
+   "id": 140,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 141,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 142,
+   "label": "PARKED",
+   "why": "Placeholder \"Contact: q22@domainregistryinc.com\""
+  },
+  {
+   "id": 143,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 144,
+   "label": "PARKED",
+   "why": "Only \"Do Not Sell or Share My Personal Information\" parking text"
+  },
+  {
+   "id": 145,
+   "label": "PARKED",
+   "why": "\"sannac.com for sale | Spaceship.com\""
+  },
+  {
+   "id": 146,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 147,
+   "label": "PARKED",
+   "why": "Redirects to sedo.com domain sales lander"
+  },
+  {
+   "id": 148,
+   "label": "UNREADABLE",
+   "why": "Page shows only \"uky.com\", nothing else"
+  },
+  {
+   "id": 149,
+   "label": "UNRELATED",
+   "why": "\"Still Current Development ... Internet and CD-ROM solutions\""
+  },
+  {
+   "id": 150,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 151,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 152,
+   "label": "UNRELATED",
+   "why": "\"Virtual CFO & Accounting Services ... Chamberlain Jones LLC\""
+  },
+  {
+   "id": 153,
+   "label": "PARKED",
+   "why": "\"Site not found · DreamHost\" hosting error"
+  },
+  {
+   "id": 154,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 155,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 156,
+   "label": "UNRELATED",
+   "why": "\"Union Square Ventures is a venture capital firm\""
+  },
+  {
+   "id": 157,
+   "label": "PARKED",
+   "why": "\"Site not installed - OVHcloud\""
+  },
+  {
+   "id": 158,
+   "label": "UNRELATED",
+   "why": "Croatian \"Portal vježbeničkih tvrtki\" practice-firm portal"
+  },
+  {
+   "id": 159,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 160,
+   "label": "UNRELATED",
+   "why": "\"Casino, Gaming, and Gambling Stocks Investment Advice\""
+  },
+  {
+   "id": 161,
+   "label": "PARKED",
+   "why": "\"406 Not Acceptable nginx\" server error"
+  },
+  {
+   "id": 162,
+   "label": "UNREADABLE",
+   "why": "\"Verifying your connection... Enable JavaScript\" challenge only"
+  },
+  {
+   "id": 163,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 164,
+   "label": "PARKED",
+   "why": "\"403 Forbidden ... You don't have permission\" server error"
+  },
+  {
+   "id": 165,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 166,
+   "label": "PARKED",
+   "why": "\"hpoenix.com ... Premium domain · For sale\""
+  },
+  {
+   "id": 167,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 168,
+   "label": "PARKED",
+   "why": "\"Coming Soon wguedu.com We're under construction\""
+  },
+  {
+   "id": 169,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 170,
+   "label": "UNRELATED",
+   "why": "\"EduNova ... Strategic consulting\" education firm, no NSU mention"
+  },
+  {
+   "id": 171,
+   "label": "PARKED",
+   "why": "\"domain for sale\""
+  },
+  {
+   "id": 172,
+   "label": "UNRELATED",
+   "why": "\"vod.com — one stop, endless adult entertainment\""
+  },
+  {
+   "id": 173,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 174,
+   "label": "UNRELATED",
+   "why": "\"COD Academy | MW4 Camo Tracker for Every Weapon\""
+  },
+  {
+   "id": 175,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 176,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 177,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 178,
+   "label": "UNRELATED",
+   "why": "German \"Stellenangebote | IU Careers\", a different IU employer"
+  },
+  {
+   "id": 179,
+   "label": "UNRELATED",
+   "why": "\"ari-zona.com : Hochwertiger Silberschmuck\" jewelry shop"
+  },
+  {
+   "id": 180,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 181,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 182,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 183,
+   "label": "UNRELATED",
+   "why": "Arabic \"مكتبة الجامعة الإسلامية المركزية\" Islamic University library"
+  },
+  {
+   "id": 184,
+   "label": "PARKED",
+   "why": "\"The domain is on BIN Sales and available for purchase\""
+  },
+  {
+   "id": 185,
+   "label": "PARKED",
+   "why": "Only \"Do Not Sell or Share My Personal Information\" parking text"
+  },
+  {
+   "id": 186,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 187,
+   "label": "UNRELATED",
+   "why": "Ends on www.ucsc.edu, a different UC campus"
+  },
+  {
+   "id": 188,
+   "label": "OWN",
+   "why": "Redirects to www.boisestate.edu \"Boise State University\" home"
+  },
+  {
+   "id": 189,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 190,
+   "label": "PARKED",
+   "why": "Redirects to forsale.godaddy.com sale page"
+  },
+  {
+   "id": 191,
+   "label": "PARKED",
+   "why": "301 to lasallegroup.com, empty page"
+  },
+  {
+   "id": 192,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 193,
+   "label": "PARKED",
+   "why": "\"GU.COM is for sale | www.brandforce.com\""
+  },
+  {
+   "id": 194,
+   "label": "PARKED",
+   "why": "\"The domain name ULEL.COM is for sale Price US$33750\""
+  },
+  {
+   "id": 195,
+   "label": "PARKED",
+   "why": "\"has been recently registered with namecheap.com\""
+  },
+  {
+   "id": 196,
+   "label": "UNRELATED",
+   "why": "Ukrainian NGO \"ГО УАПППДПО\" projects and partners"
+  },
+  {
+   "id": 197,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 198,
+   "label": "UNRELATED",
+   "why": "Redirects to \"Personal Banking | Beem Credit Union\""
+  },
+  {
+   "id": 199,
+   "label": "UNREADABLE",
+   "why": "Page shows only \"phoenixlogin.com\", nothing else"
+  },
+  {
+   "id": 200,
+   "label": "PARKED",
+   "why": "Only \"Do Not Sell or Share My Personal Information\" parking text"
+  },
+  {
+   "id": 201,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 202,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 203,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 204,
+   "label": "PARKED",
+   "why": "Redirect ends in \"error code: 520\" host error"
+  },
+  {
+   "id": 205,
+   "label": "PARKED",
+   "why": "Redirects to forsale.dynadot.com sale page"
+  },
+  {
+   "id": 206,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 207,
+   "label": "PARKED",
+   "why": "\"Kent.college for sale | Spaceship.com\""
+  },
+  {
+   "id": 208,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 209,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 210,
+   "label": "UNRELATED",
+   "why": "\"2027 UCR Registration ... Filing for Motor Carriers\""
+  },
+  {
+   "id": 211,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 212,
+   "label": "UNRELATED",
+   "why": "\"Payroll Made Simple Powers Payroll\" business, no university mention"
+  },
+  {
+   "id": 213,
+   "label": "UNRELATED",
+   "why": "Turkish \"Nova-Portal Net Giriş\" login, never names the university"
+  },
+  {
+   "id": 214,
+   "label": "UNRELATED",
+   "why": "\"SNSU ... Reimagine your online presence\" web design theme"
+  },
+  {
+   "id": 215,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 216,
+   "label": "UNRELATED",
+   "why": "\"University of Colorado Colorado Springs\", another university"
+  },
+  {
+   "id": 217,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 218,
+   "label": "PARKED",
+   "why": "Redirect to galaxystudenthousing.com yields empty page"
+  },
+  {
+   "id": 219,
+   "label": "PARKED",
+   "why": "404 response, empty page"
+  },
+  {
+   "id": 220,
+   "label": "PARKED",
+   "why": "404 \"Default campaign not found\" ad-tracker page"
+  },
+  {
+   "id": 221,
+   "label": "PARKED",
+   "why": "\"error code: 521\" host error"
+  },
+  {
+   "id": 222,
+   "label": "PARKED",
+   "why": "\"The domain name DPP.COM is available for sale\""
+  },
+  {
+   "id": 223,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 224,
+   "label": "PARKED",
+   "why": "Only \"Do Not Sell or Share My Personal Information\" parking text"
+  },
+  {
+   "id": 225,
+   "label": "UNRELATED",
+   "why": "Vietnamese \"Devry — Landing page, website, web bán hàng\" agency"
+  },
+  {
+   "id": 226,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 227,
+   "label": "PARKED",
+   "why": "302 to smc.hrapply.com, no page content returned"
+  },
+  {
+   "id": 228,
+   "label": "UNRELATED",
+   "why": "\"Home Page - Winston-Salem State University\", another university"
+  },
+  {
+   "id": 229,
+   "label": "UNRELATED",
+   "why": "Redirects to \"Portland State University Foundation\", different PSU"
+  },
+  {
+   "id": 230,
+   "label": "PARKED",
+   "why": "Redirects to Tide \"websites/under-construction\" placeholder"
+  },
+  {
+   "id": 231,
+   "label": "UNRELATED",
+   "why": "\"St. George's University, Accredited Caribbean Medical School\""
+  },
+  {
+   "id": 232,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 233,
+   "label": "PARKED",
+   "why": "Redirect to call4health.com gives \"403 Forbidden nginx\""
+  },
+  {
+   "id": 234,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 235,
+   "label": "UNRELATED",
+   "why": "Redirects to \"OYO LIQUORS\" store in Zephyrhills, FL"
+  },
+  {
+   "id": 236,
+   "label": "UNRELATED",
+   "why": "\"ScreenConnect Remote Support Software\" page, no Temple mention"
+  },
+  {
+   "id": 237,
+   "label": "PARKED",
+   "why": "Bitly \"Custom BSD Landing Page\" placeholder"
+  },
+  {
+   "id": 238,
+   "label": "UNREADABLE",
+   "why": "Only \"This page requires frames. Click here\""
+  },
+  {
+   "id": 239,
+   "label": "UNRELATED",
+   "why": "Indonesian \"ARJUNA189\" gambling spam page"
+  },
+  {
+   "id": 240,
+   "label": "PARKED",
+   "why": "\"CXOD.com - domain for sale · 4L.com\""
+  },
+  {
+   "id": 241,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 242,
+   "label": "PARKED",
+   "why": "\"ConnectYourDomain Error | Wix.com\" hosting error"
+  },
+  {
+   "id": 243,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 244,
+   "label": "PARKED",
+   "why": "\"Domain registration has expired\" Namecheap notice"
+  },
+  {
+   "id": 245,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 246,
+   "label": "PARKED",
+   "why": "404 response, empty page"
+  },
+  {
+   "id": 247,
+   "label": "PARKED",
+   "why": "\"rsu.com domain name is for sale. Inquire now.\""
+  },
+  {
+   "id": 248,
+   "label": "UNRELATED",
+   "why": "Redirects to heysac.com \"Sac\", UK phone \"0333 210 0800\""
+  },
+  {
+   "id": 249,
+   "label": "PARKED",
+   "why": "\"404 Not Found ... requested URL was not found\""
+  },
+  {
+   "id": 250,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 251,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 252,
+   "label": "UNRELATED",
+   "why": "\"Free Online Golf Game ... WGT : World Golf Tour\""
+  },
+  {
+   "id": 253,
+   "label": "UNRELATED",
+   "why": "Redirects to X profile \"Justin Bauer (@JustinBauer)\""
+  },
+  {
+   "id": 254,
+   "label": "PARKED",
+   "why": "Redirects to atom.com/name/Hruh domain marketplace"
+  },
+  {
+   "id": 255,
+   "label": "PARKED",
+   "why": "\"Index of /\" empty directory listing"
+  },
+  {
+   "id": 256,
+   "label": "PARKED",
+   "why": "ww38 parking host returning \"502 Bad Gateway nginx\""
+  },
+  {
+   "id": 257,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 258,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 259,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 260,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 261,
+   "label": "PARKED",
+   "why": "ww38 parking host returning \"502 Bad Gateway nginx\""
+  },
+  {
+   "id": 262,
+   "label": "UNRELATED",
+   "why": "\"Boutique Officielle Asus\" French computer shop"
+  },
+  {
+   "id": 263,
+   "label": "UNRELATED",
+   "why": "\"Pitú – Original do Brasil\" cachaça brand page"
+  },
+  {
+   "id": 264,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 265,
+   "label": "UNRELATED",
+   "why": "\"The University of America\" in Willemstad, Curaçao, different institution"
+  },
+  {
+   "id": 266,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 267,
+   "label": "UNRELATED",
+   "why": "Dutch \"PayrollNU ... Salarisadministratie\" payroll firm"
+  },
+  {
+   "id": 268,
+   "label": "PARKED",
+   "why": "\"Coming Soon pay-cod.com We're under construction\""
+  },
+  {
+   "id": 269,
+   "label": "UNRELATED",
+   "why": "\"Illinois College | Where students Graduate READY\", another college"
+  },
+  {
+   "id": 270,
+   "label": "PARKED",
+   "why": "\"403 Error ... you don't have permission\""
+  },
+  {
+   "id": 271,
+   "label": "PARKED",
+   "why": "\"This site is not configured\" host error"
+  },
+  {
+   "id": 272,
+   "label": "UNRELATED",
+   "why": "Redirects to \"Portland State University Foundation\", different PSU"
+  },
+  {
+   "id": 273,
+   "label": "PARKED",
+   "why": "Only \"Do Not Sell or Share My Personal Information\" parking text"
+  },
+  {
+   "id": 274,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 275,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 276,
+   "label": "PARKED",
+   "why": "\"smc.academy ... Expired .academy domain for sale\""
+  },
+  {
+   "id": 277,
+   "label": "UNRELATED",
+   "why": "Redirects to German \"Impressum | Tech-Design\" Maximilian Stieg"
+  },
+  {
+   "id": 278,
+   "label": "PARKED",
+   "why": "Only \"Do Not Sell or Share My Personal Information\" parking text"
+  },
+  {
+   "id": 279,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 280,
+   "label": "PARKED",
+   "why": "\"The domain name UBSB.COM is for sale\""
+  },
+  {
+   "id": 281,
+   "label": "OWN",
+   "why": "Redirects to www.gcu.edu \"Grand Canyon University\" home"
+  },
+  {
+   "id": 282,
+   "label": "PARKED",
+   "why": "\"Coming Soon utaedu.com We're under construction\""
+  },
+  {
+   "id": 283,
+   "label": "PARKED",
+   "why": "\"This domain name (uaedu.com) is for sale\""
+  },
+  {
+   "id": 284,
+   "label": "PARKED",
+   "why": "\"Your domain is expired. Renew the domain\""
+  },
+  {
+   "id": 285,
+   "label": "UNREADABLE",
+   "why": "telepathy.com \"Just a moment... Enable JavaScript\" challenge only"
+  },
+  {
+   "id": 286,
+   "label": "PARKED",
+   "why": "200 response, empty page, no title or text"
+  },
+  {
+   "id": 287,
+   "label": "PARKED",
+   "why": "Japanese \"DOMAIN ERROR ドメインウェブの設定が見つかりません\""
+  },
+  {
+   "id": 288,
+   "label": "NOWEB",
+   "why": "Code 0, no HTTP answer"
+  },
+  {
+   "id": 289,
+   "label": "UNREADABLE",
+   "why": "Page shows only \"georgiasouthern.co\", nothing else"
+  },
+  {
+   "id": 290,
+   "label": "UNREADABLE",
+   "why": "500 \"安全跳转页面 ... 正在校验网络\" interstitial only"
+  },
+  {
+   "id": 291,
+   "label": "PARKED",
+   "why": "301 response with empty page"
+  },
+  {
+   "id": 292,
+   "label": "PARKED",
+   "why": "\"Für diese Domain steht momentan keine Website zur Verfügung\""
+  },
+  {
+   "id": 293,
+   "label": "UNRELATED",
+   "why": "\"BlueMap\" map viewer app page, no Cornell mention"
+  },
+  {
+   "id": 294,
+   "label": "PARKED",
+   "why": "\"Coming Soon usfedu.com We're under construction\""
+  },
+  {
+   "id": 295,
+   "label": "UNRELATED",
+   "why": "Redirects to fang.com \"全国房地产门户\" real-estate portal"
+  },
+  {
+   "id": 296,
+   "label": "UNREADABLE",
+   "why": "Only \"Redirecting... Loading . . .\""
+  },
+  {
+   "id": 297,
+   "label": "UNRELATED",
+   "why": "\"SecureCOD - Verifica COD Intelligente\" Italian e-commerce tool"
+  },
+  {
+   "id": 298,
+   "label": "PARKED",
+   "why": "\"has been recently registered with namecheap.com\""
+  },
+  {
+   "id": 299,
+   "label": "UNRELATED",
+   "why": "\"Ohiio Technologies Landing Page\", a tech company"
+  },
+  {
+   "id": 300,
+   "label": "OWN",
+   "why": "Redirects to usc.edu \"University of Southern California\""
+  }
+ ]
+}

@@ -22,18 +22,18 @@ Theme alignment: **Cybersecurity** (finds phishing-ready look-alike domains) · 
 another ending (`fiu.academy`), glue `edu` into it (`fiu-edu.com`), or add a service word (`fiuverify.com`). Students read the start of an
 address, where the school's name sits; the owner is at the end. School IT teams rarely see the whole list.
 
-On 2026-12-10, 83 look-alikes of `fiu.edu` existed in DNS. Six were clearly aimed at FIU and running a website or mail server, five of
-them with their own mail server; one (`fiuverify.com`) was registered 206 days earlier.
+On 2026-12-10, 83 look-alikes of `fiu.edu` existed in DNS. Six were built to look like FIU's address and had a website or mail server
+running, five of them with their own mail server; one (`fiuverify.com`) was registered 206 days earlier.
 
 ## What it does
 
-1. **Scan a school.** Type a domain. The app generates 370–560 look-alike names, asks live DNS which ones exist, reads their mail, name-server,
+1. **Scan a school.** Type a domain. The app generates 332–899 look-alike names (median 422), asks live DNS which ones exist, reads their mail, name-server,
    web and SPF records, looks up registration dates (RDAP), and sorts them: **Warn first · Keep an eye on · Probably someone else · Your school's own.**
    Every row says what the trick is and why it got its verdict.
 2. **Check a link.** Paste a link; it is split into "who owns it" (green) and "words the owner picked" (grey). Punycode (`xn--`) is flagged.
 3. **Spot the fake.** A five-question quiz whose wrong answers are look-alikes that exist today.
 4. **Tell IT.** A ready-to-send report for the school's security team with defanged addresses (`fiu-edu[.]com`). The app sends nothing.
-5. **Census.** Charts and a searchable table for 209 large U.S. universities.
+5. **Census.** Charts and a searchable table for 209 large U.S. colleges and universities.
 
 ## How it works
 
@@ -56,14 +56,17 @@ opens a look-alike site.
 
 ## Results (held-out schools, rules frozen first)
 
-| Method | Warnings per school | Precision | Recall |
-|---|---|---|---|
-| Lookalike Lens "warn first" | 6.2 | 3.3% | 100% (5 of 5) |
-| Every registered look-alike (dnstwist-style list) | 64.3 | 0.3% | 100% |
-| Every look-alike with a mail server | 28.5 | 0.3% | 40% |
+| Method | Names flagged per school | Pages aimed at a school kept (of 3 sampled) |
+|---|---|---|
+| Lookalike Lens "warn first" | 6.2 | 3 |
+| Every registered look-alike (a plain list) | 64.3 | 3 |
+| Every look-alike with a mail server | 28.5 | 2 |
 
-55% of live look-alikes are parked or for sale, 23% belong to unrelated owners and only 0.3% are aimed at the school, so a plain list
-buries the few that matter. Full protocol, intervals, failures and what was dropped: [`results/RESULTS.md`](results/RESULTS.md).
+300 live look-alikes from 108 held-out schools, labelled by two blind labellers (κ = 0.963). About half of live look-alikes are parked
+or for sale and only about 1 in 520 is a page aimed at the school or its students, so a plain list buries the few that matter. Three is
+a small number: the 150 sampled names outside "warn first" had none, which still allows up to 2% of them to be missed.
+dnstwist, even given our endings and service words, finds 18% of the "warn first" names. Protocol, failures and what was dropped:
+[`results/RESULTS.md`](results/RESULTS.md).
 
 ## Run it
 
@@ -79,9 +82,10 @@ python3 analysis/build_universities.py HD2024.zip     # NCES IPEDS file, see Dat
 node analysis/census.mjs dev 4 && node analysis/census.mjs heldout 4
 node analysis/enrich_rdap.mjs all 4
 node analysis/summarize.mjs all
-node analysis/sample_and_fetch.mjs                    # then label eval/heldout_evidence.json per eval/LABELING_GUIDE.md
-node analysis/evaluate.mjs
-python3 -I analysis/dnstwist_names.py <dnstwist wheel> && node analysis/compare_dnstwist.mjs
+node analysis/sample_and_fetch.mjs                    # then two labellers label eval/heldout_evidence.json per eval/LABELING_GUIDE.md
+FREEZE_COMMIT=16941d6 node analysis/evaluate.mjs      # merges heldout_labels_A/B.json
+python3 -I analysis/dnstwist_names.py <dnstwist wheel> default && node analysis/compare_dnstwist.mjs
+python3 -I analysis/dnstwist_names.py <dnstwist wheel> tuned && node analysis/compare_dnstwist.mjs tuned
 ```
 
 ## Team and contributions
@@ -99,14 +103,15 @@ JavaScript (ES modules, Node 24 for analysis), HTML/CSS, Python 3 (IPEDS parsing
 - Registration dates: IANA RDAP bootstrap (https://data.iana.org/rdap/dns.json) and the registries' RDAP servers
 - Baseline only: dnstwist 20250130 (https://github.com/elceef/dnstwist, Apache-2.0) — used to generate a comparison name list, not shipped
 - Starter template: HACKUNIVERSITYWORLDWIDE/starter-hackathon-project (this repository is its fork)
-- AI use: Claude (Anthropic) helped write code, tests and text, and labelled the held-out evidence blind (see `eval/LABELING_GUIDE.md`).
+- AI use: built with Claude (Anthropic) as a coding assistant: it wrote most of the code, tests and text under my direction and review.
+  Two Claude models (Sonnet, Opus) were the blind labellers of the held-out evidence (see `eval/LABELING_GUIDE.md`); no human labelled it.
   The app itself uses no AI. Every number comes from the scripts in this repository.
 
 ## Limits
 
 DNS shows what is set up, not intent: a live look-alike can be an honest business. Parked/for-sale pages on ordinary hosting look like
-live sites. `.co`, `.io`, `.me` and `.us` publish no registration dates. Results change daily; the census is a snapshot from
-2026-12-10. Not yet tested with students or with a screen reader.
+live sites. `.co`, `.io`, `.me` and `.us` have no RDAP server in the IANA bootstrap, so no registration date. Results change daily; the census is a snapshot from
+2026-12-10. Only 3 aimed pages turned up in the evaluation, so recall is not pinned down. Not yet tested with students or with a screen reader.
 
 ## Licence
 

@@ -295,7 +295,7 @@ export function tier(r, target) {
   return 'noise';
 }
 export const TIER_INFO = {
-  warn: { rank: 0, label: 'Warn first', blurb: 'Clearly aimed at your school (or a brand-new copy of its name) and running a website or email right now.' },
+  warn: { rank: 0, label: 'Warn first', blurb: 'Built to look like your school\'s address (or a brand-new copy of its name) with a website or email running right now. Check these first; most turn out to be parked or someone else\'s.' },
   watch: { rank: 1, label: 'Keep an eye on', blurb: 'Points at your school but is parked, idle, or old enough that it may be an unrelated business.' },
   noise: { rank: 2, label: 'Probably someone else', blurb: 'Another college (.edu), a plain typo of a short name, or a name registered 10+ years ago.' },
   own: { rank: 3, label: "Your school's own", blurb: 'DNS ties it back to the real school — likely registered to protect students.' },

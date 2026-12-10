@@ -67,7 +67,7 @@ function renderScan(res, secs) {
   const real = res.target.domain;
   $('#progress-text').textContent = `Done in ${secs} s — ${res.results.length} names checked, ${live.length} exist. Rules v${res.rulesVersion}.`;
   const cards = ['warn', 'watch', 'noise', 'own'].map(t => `<a class="card t-${t}" href="#tier-${t}"><span class="n">${by(t).length}</span><span class="l">${TIER_INFO[t].label}</span></a>`).join('');
-  $('#summary').innerHTML = `<p class="sum-line"><strong>${esc(real)}</strong> — ${by('warn').length ? `${by('warn').length} look-alike${by('warn').length > 1 ? 's' : ''} clearly aimed at this school ${by('warn').length > 1 ? 'are' : 'is'} running a website or email server.` : 'no look-alike aimed at this school is running a website or email server right now.'}</p><div class="cards">${cards}</div>`;
+  $('#summary').innerHTML = `<p class="sum-line"><strong>${esc(real)}</strong> — ${by('warn').length ? `${by('warn').length} look-alike${by('warn').length > 1 ? 's' : ''} built to look like this school's address ${by('warn').length > 1 ? 'are' : 'is'} running a website or email server.` : 'no look-alike aimed at this school is running a website or email server right now.'}</p><div class="cards">${cards}</div>`;
   $('#summary').hidden = false;
   const sections = ['warn', 'watch', 'noise', 'own'].map(t => {
     const rows = by(t).sort((x, y) => CLASS_INFO[x.cls].rank - CLASS_INFO[y.cls].rank || x.name.localeCompare(y.name));
@@ -172,8 +172,8 @@ function renderCensus(c) {
 
 // ---------- measured accuracy ----------
 fetch('data/eval_summary.json').then(r => r.json()).then(e => {
-  const rows = e.rows.map(r => `<tr><td>${esc(r.method)}</td><td>${r.flaggedPerSchool.toFixed(1)}</td><td>${(100 * r.precision).toFixed(1)}%</td><td>${(100 * r.recall).toFixed(0)}%</td></tr>`).join('');
-  $('#acc-table').innerHTML = `<table><thead><tr><th>Method</th><th>Warnings per school</th><th>Precision</th><th>Recall</th></tr></thead><tbody>${rows}</tbody></table>
+  const rows = e.rows.map(r => `<tr><td>${esc(r.method)}</td><td>${r.flaggedPerSchool.toFixed(1)}</td><td>${r.kept} of ${e.positivesSampled}</td><td>${(100 * r.precision).toFixed(1)}%</td></tr>`).join('');
+  $('#acc-table').innerHTML = `<table><thead><tr><th>Method</th><th>Names flagged per school</th><th>Pages aimed at a school it kept (sample)</th><th>Precision</th></tr></thead><tbody>${rows}</tbody></table>
     <p class="limits">${esc(e.note)}</p>`;
   if (e.freezeCommit) $('#freeze-commit').textContent = e.freezeCommit;
 }).catch(() => { $('#acc-table').textContent = 'Evaluation file missing.'; });

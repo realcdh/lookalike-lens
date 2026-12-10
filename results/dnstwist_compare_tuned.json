@@ -1,0 +1,15 @@
+{
+ "tool": "dnstwist 20250130 default fuzzers + --tld (17 endings) + --dictionary (32 words)",
+ "oursLive": 6939,
+ "dtLive": 1790,
+ "dtLiveNotOurs": 112,
+ "dtLiveEdu": 647,
+ "dtOnlyEdu": 112,
+ "oursWarn": 665,
+ "oursWarnInDt": 121,
+ "dtNames": 38329,
+ "oursNames": 50955,
+ "schools": 108,
+ "dtLiveEduShare": 0.361,
+ "oursWarnFoundByDtShare": 0.182
+}

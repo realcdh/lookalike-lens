@@ -1,5 +1,6 @@
 {
  "rulesVersion": "1.0.0",
+ "guide": "v2",
  "population": {
   "warn": 665,
   "other": 6274
@@ -8,118 +9,122 @@
   "warn": 150,
   "other": 150
  },
+ "heldoutSchools": 108,
+ "kappa": 0.963,
+ "disagreements": 7,
  "labelCounts": {
-  "PARKED": 166,
-  "UNRELATED": 71,
-  "NOWEB": 53,
-  "SUSPECT": 5,
-  "OWN": 5
+  "PARKED": 157,
+  "UNRELATED": 68,
+  "NOWEB": 52,
+  "UNREADABLE": 15,
+  "TARGETS_STUDENTS": 2,
+  "OWN": 5,
+  "IMPERSONATES": 1
  },
- "primary": {
-  "positive": "SUSPECT (aimed at the school or its students)",
-  "positivesEst": 22,
+ "weightedShare": {
+  "PARKED": 0.5206,
+  "UNRELATED": 0.2159,
+  "NOWEB": 0.1949,
+  "UNREADABLE": 0.0473,
+  "TARGETS_STUDENTS": 0.0013,
+  "OWN": 0.0194,
+  "IMPERSONATES": 0.0006
+ },
+ "aimed": {
+  "positive": "IMPERSONATES or TARGETS_STUDENTS (page aimed at the school or its students)",
+  "positivesEst": 13.3,
+  "positivesSampled": 3,
   "rows": [
    {
     "method": "Lookalike Lens \"warn first\"",
     "flaggedEst": 665,
-    "precision": 0.033,
-    "recall": 1
+    "precision": 0.02,
+    "recall": 1,
+    "keptSampled": 3
    },
    {
     "method": "Lens \"warn\" + \"keep an eye on\"",
     "flaggedEst": 2338,
-    "precision": 0.009,
-    "recall": 1
+    "precision": 0.0057,
+    "recall": 1,
+    "keptSampled": 3
    },
    {
     "method": "Baseline A: every registered look-alike",
     "flaggedEst": 6939,
-    "precision": 0.003,
-    "recall": 1
+    "precision": 0.0019,
+    "recall": 1,
+    "keptSampled": 3
    },
    {
     "method": "Baseline B: every look-alike with a mail server",
     "flaggedEst": 3082,
-    "precision": 0.003,
-    "recall": 0.4
+    "precision": 0.0029,
+    "recall": 0.667,
+    "keptSampled": 2
    }
   ]
  },
- "webOnly": {
-  "positive": "SUSPECT, names with no web answer (NOWEB) left out",
-  "positivesEst": 22,
-  "rows": [
-   {
-    "method": "Lookalike Lens \"warn first\"",
-    "flaggedEst": 567,
-    "precision": 0.039,
-    "recall": 1
-   },
-   {
-    "method": "Lens \"warn\" + \"keep an eye on\"",
-    "flaggedEst": 1780,
-    "precision": 0.012,
-    "recall": 1
-   },
-   {
-    "method": "Baseline A: every registered look-alike",
-    "flaggedEst": 5545,
-    "precision": 0.004,
-    "recall": 1
-   },
-   {
-    "method": "Baseline B: every look-alike with a mail server",
-    "flaggedEst": 2589,
-    "precision": 0.003,
-    "recall": 0.4
-   }
-  ]
- },
- "broad": {
-  "positive": "SUSPECT or PARKED (not the school, not an unrelated owner)",
-  "positivesEst": 3824,
+ "impersonates": {
+  "positive": "IMPERSONATES only",
+  "positivesEst": 4.4,
+  "positivesSampled": 1,
   "rows": [
    {
     "method": "Lookalike Lens \"warn first\"",
     "flaggedEst": 665,
-    "precision": 0.593,
-    "recall": 0.103
+    "precision": 0.0067,
+    "recall": 1,
+    "keptSampled": 1
    },
    {
     "method": "Lens \"warn\" + \"keep an eye on\"",
     "flaggedEst": 2338,
-    "precision": 0.616,
-    "recall": 0.377
+    "precision": 0.0019,
+    "recall": 1,
+    "keptSampled": 1
    },
    {
     "method": "Baseline A: every registered look-alike",
     "flaggedEst": 6939,
-    "precision": 0.551,
-    "recall": 1
+    "precision": 0.0006,
+    "recall": 1,
+    "keptSampled": 1
    },
    {
     "method": "Baseline B: every look-alike with a mail server",
     "flaggedEst": 3082,
-    "precision": 0.441,
-    "recall": 0.355
+    "precision": 0,
+    "recall": 0,
+    "keptSampled": 0
    }
   ]
+ },
+ "missedBound": {
+  "otherSampled": 150,
+  "otherPositives": 0,
+  "upper95": 0.0198,
+  "upperNames": 124,
+  "warnPositivesEst": 13.3,
+  "recallLower95": 0.097
  },
  "byStratum": {
   "warn": {
-   "PARKED": 84,
-   "UNRELATED": 37,
+   "PARKED": 79,
+   "UNRELATED": 36,
    "NOWEB": 22,
-   "SUSPECT": 5,
-   "OWN": 2
+   "UNREADABLE": 8,
+   "TARGETS_STUDENTS": 2,
+   "OWN": 2,
+   "IMPERSONATES": 1
   },
   "other": {
-   "PARKED": 82,
-   "UNRELATED": 34,
-   "NOWEB": 31,
+   "PARKED": 78,
+   "UNRELATED": 32,
+   "NOWEB": 30,
+   "UNREADABLE": 7,
    "OWN": 3
   }
  },
- "heldoutSchools": 108,
  "freezeCommit": "16941d6"
 }

@@ -1,1505 +1,1250 @@
 {
- "labeller": "blind LLM labeller (Claude Sonnet), evidence-only, 2026-12-10",
- "labels": [
-  {
-   "id": 1,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 2,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 3,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 4,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 5,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 6,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 7,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 8,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 9,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 10,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 11,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 12,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 13,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 14,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 15,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 16,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 17,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 18,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 19,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 20,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 21,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 22,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 23,
-   "label": "SUSPECT",
-   "why": "targets school or students, or login form"
-  },
-  {
-   "id": 24,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 25,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 26,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 27,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
+ "labeller": "consensus of blind labellers A and B (B on disagreement)",
+ "kappa": 0.963,
+ "disagree": [
   {
    "id": 28,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 29,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
+   "A": "UNRELATED",
+   "B": "UNREADABLE",
+   "final": "UNREADABLE"
   },
   {
    "id": 30,
-   "label": "OWN",
-   "why": "ends on school's real domain"
-  },
-  {
-   "id": 31,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 32,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 33,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 34,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 35,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 36,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 37,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 38,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 39,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 40,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 41,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 42,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 43,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 44,
-   "label": "OWN",
-   "why": "ends on school's real domain"
-  },
-  {
-   "id": 45,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 46,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 47,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 48,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 49,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 50,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 51,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 52,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 53,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 54,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 55,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 56,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 57,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 58,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 59,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 60,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 61,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 62,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 63,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 64,
-   "label": "SUSPECT",
-   "why": "targets school or students, or login form"
-  },
-  {
-   "id": 65,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 66,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 67,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 68,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 69,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 70,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 71,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 72,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 73,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
+   "A": "UNREADABLE",
+   "B": "OWN",
+   "final": "OWN"
   },
   {
    "id": 74,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 75,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 76,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 77,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 78,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 79,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 80,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 81,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 82,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 83,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 84,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 85,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 86,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 87,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 88,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 89,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 90,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 91,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 92,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 93,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 94,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 95,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 96,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 97,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 98,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 99,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 100,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 101,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 102,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 103,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 104,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 105,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 106,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 107,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 108,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 109,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 110,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 111,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 112,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 113,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 114,
-   "label": "SUSPECT",
-   "why": "targets school or students, or login form"
-  },
-  {
-   "id": 115,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 116,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 117,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 118,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 119,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 120,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 121,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 122,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 123,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 124,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 125,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 126,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 127,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 128,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 129,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 130,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 131,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 132,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 133,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 134,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 135,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 136,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 137,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 138,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 139,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 140,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 141,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 142,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 143,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 144,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 145,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 146,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 147,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
+   "A": "UNRELATED",
+   "B": "PARKED",
+   "final": "PARKED"
   },
   {
    "id": 148,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 149,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 150,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 151,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 152,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 153,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 154,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 155,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 156,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 157,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 158,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 159,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 160,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 161,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 162,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 163,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 164,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 165,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 166,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 167,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 168,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 169,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 170,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 171,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 172,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 173,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 174,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 175,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 176,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 177,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 178,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 179,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 180,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 181,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 182,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 183,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 184,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 185,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 186,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 187,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 188,
-   "label": "OWN",
-   "why": "ends on school's real domain"
-  },
-  {
-   "id": 189,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 190,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 191,
-   "label": "PARKED",
-   "why": "empty page after redirect"
-  },
-  {
-   "id": 192,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 193,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 194,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 195,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 196,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 197,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 198,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
+   "A": "PARKED",
+   "B": "UNREADABLE",
+   "final": "UNREADABLE"
   },
   {
    "id": 199,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 200,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 201,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 202,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 203,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 204,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 205,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 206,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 207,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 208,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 209,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 210,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 211,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 212,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 213,
-   "label": "SUSPECT",
-   "why": "targets school or students, or login form"
-  },
-  {
-   "id": 214,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 215,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 216,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 217,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 218,
-   "label": "SUSPECT",
-   "why": "targets school or students, or login form"
-  },
-  {
-   "id": 219,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 220,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 221,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 222,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 223,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 224,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 225,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 226,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 227,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 228,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 229,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 230,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 231,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 232,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 233,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 234,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 235,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 236,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 237,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
+   "A": "PARKED",
+   "B": "UNREADABLE",
+   "final": "UNREADABLE"
   },
   {
    "id": 238,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 239,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 240,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 241,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 242,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 243,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 244,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 245,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 246,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 247,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 248,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 249,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 250,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 251,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 252,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 253,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 254,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 255,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 256,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 257,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 258,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 259,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 260,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 261,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 262,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 263,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 264,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 265,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 266,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 267,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 268,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 269,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 270,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 271,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 272,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 273,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 274,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
-  },
-  {
-   "id": 275,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 276,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 277,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
-  },
-  {
-   "id": 278,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 279,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 280,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 281,
-   "label": "OWN",
-   "why": "ends on school's real domain"
-  },
-  {
-   "id": 282,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 283,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 284,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 285,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 286,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 287,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
-  },
-  {
-   "id": 288,
-   "label": "NOWEB",
-   "why": "no HTTP answer, code 0"
+   "A": "PARKED",
+   "B": "UNREADABLE",
+   "final": "UNREADABLE"
   },
   {
    "id": 289,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
+   "A": "PARKED",
+   "B": "UNREADABLE",
+   "final": "UNREADABLE"
+  }
+ ],
+ "labels": [
+  {
+   "id": 1,
+   "label": "PARKED"
+  },
+  {
+   "id": 2,
+   "label": "PARKED"
+  },
+  {
+   "id": 3,
+   "label": "PARKED"
+  },
+  {
+   "id": 4,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 5,
+   "label": "PARKED"
+  },
+  {
+   "id": 6,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 7,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 8,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 9,
+   "label": "NOWEB"
+  },
+  {
+   "id": 10,
+   "label": "PARKED"
+  },
+  {
+   "id": 11,
+   "label": "PARKED"
+  },
+  {
+   "id": 12,
+   "label": "NOWEB"
+  },
+  {
+   "id": 13,
+   "label": "PARKED"
+  },
+  {
+   "id": 14,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 15,
+   "label": "PARKED"
+  },
+  {
+   "id": 16,
+   "label": "NOWEB"
+  },
+  {
+   "id": 17,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 18,
+   "label": "UNREADABLE"
+  },
+  {
+   "id": 19,
+   "label": "PARKED"
+  },
+  {
+   "id": 20,
+   "label": "PARKED"
+  },
+  {
+   "id": 21,
+   "label": "PARKED"
+  },
+  {
+   "id": 22,
+   "label": "NOWEB"
+  },
+  {
+   "id": 23,
+   "label": "TARGETS_STUDENTS"
+  },
+  {
+   "id": 24,
+   "label": "PARKED"
+  },
+  {
+   "id": 25,
+   "label": "PARKED"
+  },
+  {
+   "id": 26,
+   "label": "PARKED"
+  },
+  {
+   "id": 27,
+   "label": "UNREADABLE"
+  },
+  {
+   "id": 28,
+   "label": "UNREADABLE"
+  },
+  {
+   "id": 29,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 30,
+   "label": "OWN"
+  },
+  {
+   "id": 31,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 32,
+   "label": "PARKED"
+  },
+  {
+   "id": 33,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 34,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 35,
+   "label": "PARKED"
+  },
+  {
+   "id": 36,
+   "label": "PARKED"
+  },
+  {
+   "id": 37,
+   "label": "PARKED"
+  },
+  {
+   "id": 38,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 39,
+   "label": "PARKED"
+  },
+  {
+   "id": 40,
+   "label": "PARKED"
+  },
+  {
+   "id": 41,
+   "label": "PARKED"
+  },
+  {
+   "id": 42,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 43,
+   "label": "NOWEB"
+  },
+  {
+   "id": 44,
+   "label": "OWN"
+  },
+  {
+   "id": 45,
+   "label": "PARKED"
+  },
+  {
+   "id": 46,
+   "label": "PARKED"
+  },
+  {
+   "id": 47,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 48,
+   "label": "PARKED"
+  },
+  {
+   "id": 49,
+   "label": "PARKED"
+  },
+  {
+   "id": 50,
+   "label": "NOWEB"
+  },
+  {
+   "id": 51,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 52,
+   "label": "PARKED"
+  },
+  {
+   "id": 53,
+   "label": "PARKED"
+  },
+  {
+   "id": 54,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 55,
+   "label": "UNREADABLE"
+  },
+  {
+   "id": 56,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 57,
+   "label": "PARKED"
+  },
+  {
+   "id": 58,
+   "label": "NOWEB"
+  },
+  {
+   "id": 59,
+   "label": "PARKED"
+  },
+  {
+   "id": 60,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 61,
+   "label": "PARKED"
+  },
+  {
+   "id": 62,
+   "label": "PARKED"
+  },
+  {
+   "id": 63,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 64,
+   "label": "TARGETS_STUDENTS"
+  },
+  {
+   "id": 65,
+   "label": "NOWEB"
+  },
+  {
+   "id": 66,
+   "label": "PARKED"
+  },
+  {
+   "id": 67,
+   "label": "PARKED"
+  },
+  {
+   "id": 68,
+   "label": "PARKED"
+  },
+  {
+   "id": 69,
+   "label": "PARKED"
+  },
+  {
+   "id": 70,
+   "label": "PARKED"
+  },
+  {
+   "id": 71,
+   "label": "PARKED"
+  },
+  {
+   "id": 72,
+   "label": "NOWEB"
+  },
+  {
+   "id": 73,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 74,
+   "label": "PARKED"
+  },
+  {
+   "id": 75,
+   "label": "PARKED"
+  },
+  {
+   "id": 76,
+   "label": "NOWEB"
+  },
+  {
+   "id": 77,
+   "label": "NOWEB"
+  },
+  {
+   "id": 78,
+   "label": "PARKED"
+  },
+  {
+   "id": 79,
+   "label": "PARKED"
+  },
+  {
+   "id": 80,
+   "label": "PARKED"
+  },
+  {
+   "id": 81,
+   "label": "NOWEB"
+  },
+  {
+   "id": 82,
+   "label": "PARKED"
+  },
+  {
+   "id": 83,
+   "label": "UNREADABLE"
+  },
+  {
+   "id": 84,
+   "label": "PARKED"
+  },
+  {
+   "id": 85,
+   "label": "PARKED"
+  },
+  {
+   "id": 86,
+   "label": "NOWEB"
+  },
+  {
+   "id": 87,
+   "label": "UNREADABLE"
+  },
+  {
+   "id": 88,
+   "label": "PARKED"
+  },
+  {
+   "id": 89,
+   "label": "PARKED"
+  },
+  {
+   "id": 90,
+   "label": "PARKED"
+  },
+  {
+   "id": 91,
+   "label": "PARKED"
+  },
+  {
+   "id": 92,
+   "label": "NOWEB"
+  },
+  {
+   "id": 93,
+   "label": "NOWEB"
+  },
+  {
+   "id": 94,
+   "label": "NOWEB"
+  },
+  {
+   "id": 95,
+   "label": "NOWEB"
+  },
+  {
+   "id": 96,
+   "label": "NOWEB"
+  },
+  {
+   "id": 97,
+   "label": "PARKED"
+  },
+  {
+   "id": 98,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 99,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 100,
+   "label": "PARKED"
+  },
+  {
+   "id": 101,
+   "label": "PARKED"
+  },
+  {
+   "id": 102,
+   "label": "PARKED"
+  },
+  {
+   "id": 103,
+   "label": "NOWEB"
+  },
+  {
+   "id": 104,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 105,
+   "label": "PARKED"
+  },
+  {
+   "id": 106,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 107,
+   "label": "PARKED"
+  },
+  {
+   "id": 108,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 109,
+   "label": "UNREADABLE"
+  },
+  {
+   "id": 110,
+   "label": "NOWEB"
+  },
+  {
+   "id": 111,
+   "label": "PARKED"
+  },
+  {
+   "id": 112,
+   "label": "PARKED"
+  },
+  {
+   "id": 113,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 114,
+   "label": "IMPERSONATES"
+  },
+  {
+   "id": 115,
+   "label": "PARKED"
+  },
+  {
+   "id": 116,
+   "label": "PARKED"
+  },
+  {
+   "id": 117,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 118,
+   "label": "PARKED"
+  },
+  {
+   "id": 119,
+   "label": "PARKED"
+  },
+  {
+   "id": 120,
+   "label": "NOWEB"
+  },
+  {
+   "id": 121,
+   "label": "NOWEB"
+  },
+  {
+   "id": 122,
+   "label": "PARKED"
+  },
+  {
+   "id": 123,
+   "label": "NOWEB"
+  },
+  {
+   "id": 124,
+   "label": "PARKED"
+  },
+  {
+   "id": 125,
+   "label": "NOWEB"
+  },
+  {
+   "id": 126,
+   "label": "PARKED"
+  },
+  {
+   "id": 127,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 128,
+   "label": "NOWEB"
+  },
+  {
+   "id": 129,
+   "label": "PARKED"
+  },
+  {
+   "id": 130,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 131,
+   "label": "PARKED"
+  },
+  {
+   "id": 132,
+   "label": "PARKED"
+  },
+  {
+   "id": 133,
+   "label": "PARKED"
+  },
+  {
+   "id": 134,
+   "label": "PARKED"
+  },
+  {
+   "id": 135,
+   "label": "PARKED"
+  },
+  {
+   "id": 136,
+   "label": "PARKED"
+  },
+  {
+   "id": 137,
+   "label": "NOWEB"
+  },
+  {
+   "id": 138,
+   "label": "NOWEB"
+  },
+  {
+   "id": 139,
+   "label": "PARKED"
+  },
+  {
+   "id": 140,
+   "label": "PARKED"
+  },
+  {
+   "id": 141,
+   "label": "PARKED"
+  },
+  {
+   "id": 142,
+   "label": "PARKED"
+  },
+  {
+   "id": 143,
+   "label": "PARKED"
+  },
+  {
+   "id": 144,
+   "label": "PARKED"
+  },
+  {
+   "id": 145,
+   "label": "PARKED"
+  },
+  {
+   "id": 146,
+   "label": "NOWEB"
+  },
+  {
+   "id": 147,
+   "label": "PARKED"
+  },
+  {
+   "id": 148,
+   "label": "UNREADABLE"
+  },
+  {
+   "id": 149,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 150,
+   "label": "NOWEB"
+  },
+  {
+   "id": 151,
+   "label": "NOWEB"
+  },
+  {
+   "id": 152,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 153,
+   "label": "PARKED"
+  },
+  {
+   "id": 154,
+   "label": "PARKED"
+  },
+  {
+   "id": 155,
+   "label": "NOWEB"
+  },
+  {
+   "id": 156,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 157,
+   "label": "PARKED"
+  },
+  {
+   "id": 158,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 159,
+   "label": "PARKED"
+  },
+  {
+   "id": 160,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 161,
+   "label": "PARKED"
+  },
+  {
+   "id": 162,
+   "label": "UNREADABLE"
+  },
+  {
+   "id": 163,
+   "label": "NOWEB"
+  },
+  {
+   "id": 164,
+   "label": "PARKED"
+  },
+  {
+   "id": 165,
+   "label": "NOWEB"
+  },
+  {
+   "id": 166,
+   "label": "PARKED"
+  },
+  {
+   "id": 167,
+   "label": "NOWEB"
+  },
+  {
+   "id": 168,
+   "label": "PARKED"
+  },
+  {
+   "id": 169,
+   "label": "NOWEB"
+  },
+  {
+   "id": 170,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 171,
+   "label": "PARKED"
+  },
+  {
+   "id": 172,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 173,
+   "label": "PARKED"
+  },
+  {
+   "id": 174,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 175,
+   "label": "PARKED"
+  },
+  {
+   "id": 176,
+   "label": "PARKED"
+  },
+  {
+   "id": 177,
+   "label": "PARKED"
+  },
+  {
+   "id": 178,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 179,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 180,
+   "label": "PARKED"
+  },
+  {
+   "id": 181,
+   "label": "NOWEB"
+  },
+  {
+   "id": 182,
+   "label": "PARKED"
+  },
+  {
+   "id": 183,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 184,
+   "label": "PARKED"
+  },
+  {
+   "id": 185,
+   "label": "PARKED"
+  },
+  {
+   "id": 186,
+   "label": "PARKED"
+  },
+  {
+   "id": 187,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 188,
+   "label": "OWN"
+  },
+  {
+   "id": 189,
+   "label": "PARKED"
+  },
+  {
+   "id": 190,
+   "label": "PARKED"
+  },
+  {
+   "id": 191,
+   "label": "PARKED"
+  },
+  {
+   "id": 192,
+   "label": "PARKED"
+  },
+  {
+   "id": 193,
+   "label": "PARKED"
+  },
+  {
+   "id": 194,
+   "label": "PARKED"
+  },
+  {
+   "id": 195,
+   "label": "PARKED"
+  },
+  {
+   "id": 196,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 197,
+   "label": "PARKED"
+  },
+  {
+   "id": 198,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 199,
+   "label": "UNREADABLE"
+  },
+  {
+   "id": 200,
+   "label": "PARKED"
+  },
+  {
+   "id": 201,
+   "label": "PARKED"
+  },
+  {
+   "id": 202,
+   "label": "NOWEB"
+  },
+  {
+   "id": 203,
+   "label": "NOWEB"
+  },
+  {
+   "id": 204,
+   "label": "PARKED"
+  },
+  {
+   "id": 205,
+   "label": "PARKED"
+  },
+  {
+   "id": 206,
+   "label": "NOWEB"
+  },
+  {
+   "id": 207,
+   "label": "PARKED"
+  },
+  {
+   "id": 208,
+   "label": "NOWEB"
+  },
+  {
+   "id": 209,
+   "label": "NOWEB"
+  },
+  {
+   "id": 210,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 211,
+   "label": "NOWEB"
+  },
+  {
+   "id": 212,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 213,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 214,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 215,
+   "label": "PARKED"
+  },
+  {
+   "id": 216,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 217,
+   "label": "PARKED"
+  },
+  {
+   "id": 218,
+   "label": "PARKED"
+  },
+  {
+   "id": 219,
+   "label": "PARKED"
+  },
+  {
+   "id": 220,
+   "label": "PARKED"
+  },
+  {
+   "id": 221,
+   "label": "PARKED"
+  },
+  {
+   "id": 222,
+   "label": "PARKED"
+  },
+  {
+   "id": 223,
+   "label": "NOWEB"
+  },
+  {
+   "id": 224,
+   "label": "PARKED"
+  },
+  {
+   "id": 225,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 226,
+   "label": "NOWEB"
+  },
+  {
+   "id": 227,
+   "label": "PARKED"
+  },
+  {
+   "id": 228,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 229,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 230,
+   "label": "PARKED"
+  },
+  {
+   "id": 231,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 232,
+   "label": "PARKED"
+  },
+  {
+   "id": 233,
+   "label": "PARKED"
+  },
+  {
+   "id": 234,
+   "label": "PARKED"
+  },
+  {
+   "id": 235,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 236,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 237,
+   "label": "PARKED"
+  },
+  {
+   "id": 238,
+   "label": "UNREADABLE"
+  },
+  {
+   "id": 239,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 240,
+   "label": "PARKED"
+  },
+  {
+   "id": 241,
+   "label": "NOWEB"
+  },
+  {
+   "id": 242,
+   "label": "PARKED"
+  },
+  {
+   "id": 243,
+   "label": "PARKED"
+  },
+  {
+   "id": 244,
+   "label": "PARKED"
+  },
+  {
+   "id": 245,
+   "label": "PARKED"
+  },
+  {
+   "id": 246,
+   "label": "PARKED"
+  },
+  {
+   "id": 247,
+   "label": "PARKED"
+  },
+  {
+   "id": 248,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 249,
+   "label": "PARKED"
+  },
+  {
+   "id": 250,
+   "label": "PARKED"
+  },
+  {
+   "id": 251,
+   "label": "NOWEB"
+  },
+  {
+   "id": 252,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 253,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 254,
+   "label": "PARKED"
+  },
+  {
+   "id": 255,
+   "label": "PARKED"
+  },
+  {
+   "id": 256,
+   "label": "PARKED"
+  },
+  {
+   "id": 257,
+   "label": "PARKED"
+  },
+  {
+   "id": 258,
+   "label": "PARKED"
+  },
+  {
+   "id": 259,
+   "label": "NOWEB"
+  },
+  {
+   "id": 260,
+   "label": "NOWEB"
+  },
+  {
+   "id": 261,
+   "label": "PARKED"
+  },
+  {
+   "id": 262,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 263,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 264,
+   "label": "NOWEB"
+  },
+  {
+   "id": 265,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 266,
+   "label": "NOWEB"
+  },
+  {
+   "id": 267,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 268,
+   "label": "PARKED"
+  },
+  {
+   "id": 269,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 270,
+   "label": "PARKED"
+  },
+  {
+   "id": 271,
+   "label": "PARKED"
+  },
+  {
+   "id": 272,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 273,
+   "label": "PARKED"
+  },
+  {
+   "id": 274,
+   "label": "NOWEB"
+  },
+  {
+   "id": 275,
+   "label": "PARKED"
+  },
+  {
+   "id": 276,
+   "label": "PARKED"
+  },
+  {
+   "id": 277,
+   "label": "UNRELATED"
+  },
+  {
+   "id": 278,
+   "label": "PARKED"
+  },
+  {
+   "id": 279,
+   "label": "PARKED"
+  },
+  {
+   "id": 280,
+   "label": "PARKED"
+  },
+  {
+   "id": 281,
+   "label": "OWN"
+  },
+  {
+   "id": 282,
+   "label": "PARKED"
+  },
+  {
+   "id": 283,
+   "label": "PARKED"
+  },
+  {
+   "id": 284,
+   "label": "PARKED"
+  },
+  {
+   "id": 285,
+   "label": "UNREADABLE"
+  },
+  {
+   "id": 286,
+   "label": "PARKED"
+  },
+  {
+   "id": 287,
+   "label": "PARKED"
+  },
+  {
+   "id": 288,
+   "label": "NOWEB"
+  },
+  {
+   "id": 289,
+   "label": "UNREADABLE"
   },
   {
    "id": 290,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
+   "label": "UNREADABLE"
   },
   {
    "id": 291,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
+   "label": "PARKED"
   },
   {
    "id": 292,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
+   "label": "PARKED"
   },
   {
    "id": 293,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
+   "label": "UNRELATED"
   },
   {
    "id": 294,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
+   "label": "PARKED"
   },
   {
    "id": 295,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
+   "label": "UNRELATED"
   },
   {
    "id": 296,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
+   "label": "UNREADABLE"
   },
   {
    "id": 297,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
+   "label": "UNRELATED"
   },
   {
    "id": 298,
-   "label": "PARKED",
-   "why": "placeholder, for sale, empty, challenge or hosting error page"
+   "label": "PARKED"
   },
   {
    "id": 299,
-   "label": "UNRELATED",
-   "why": "real page about unrelated business or other org"
+   "label": "UNRELATED"
   },
   {
    "id": 300,
-   "label": "OWN",
-   "why": "ends on school's real domain"
+   "label": "OWN"
   }
  ]
 }
