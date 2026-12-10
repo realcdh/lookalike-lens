@@ -1,0 +1,1674 @@
+[
+ {
+  "unitid": 420398,
+  "name": "Northwest Vista College",
+  "domain": "alamo.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 197869,
+  "name": "Appalachian State University",
+  "domain": "appstate.edu",
+  "state": "NC",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 449339,
+  "name": "American Public University System",
+  "domain": "apus.edu",
+  "state": "WV",
+  "control": "private for-profit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 104179,
+  "name": "University of Arizona",
+  "domain": "arizona.edu",
+  "state": "AZ",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 104151,
+  "name": "Arizona State University Campus Immersion",
+  "domain": "asu.edu",
+  "state": "AZ",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 100858,
+  "name": "Auburn University",
+  "domain": "auburn.edu",
+  "state": "AL",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 222992,
+  "name": "Austin Community College District",
+  "domain": "austincc.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 109819,
+  "name": "Bakersfield College",
+  "domain": "bakersfieldcollege.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 223232,
+  "name": "Baylor University",
+  "domain": "baylor.edu",
+  "state": "TX",
+  "control": "private nonprofit",
+  "split": "dev"
+ },
+ {
+  "unitid": 110635,
+  "name": "University of California-Berkeley",
+  "domain": "berkeley.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 142115,
+  "name": "Boise State University",
+  "domain": "boisestate.edu",
+  "state": "ID",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 132709,
+  "name": "Broward College",
+  "domain": "broward.edu",
+  "state": "FL",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 150136,
+  "name": "Ball State University",
+  "domain": "bsu.edu",
+  "state": "IN",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 164988,
+  "name": "Boston University",
+  "domain": "bu.edu",
+  "state": "MA",
+  "control": "private nonprofit",
+  "split": "dev"
+ },
+ {
+  "unitid": 196088,
+  "name": "University at Buffalo",
+  "domain": "buffalo.edu",
+  "state": "NY",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 230038,
+  "name": "Brigham Young University",
+  "domain": "byu.edu",
+  "state": "UT",
+  "control": "private nonprofit",
+  "split": "dev"
+ },
+ {
+  "unitid": 142522,
+  "name": "Brigham Young University-Idaho",
+  "domain": "byui.edu",
+  "state": "ID",
+  "control": "private nonprofit",
+  "split": "dev"
+ },
+ {
+  "unitid": 110422,
+  "name": "California Polytechnic State University-San Luis Obispo",
+  "domain": "calpoly.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 110592,
+  "name": "California State University-Los Angeles",
+  "domain": "calstatela.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 413413,
+  "name": "Capella University",
+  "domain": "capella.edu",
+  "state": "MN",
+  "control": "private for-profit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 111887,
+  "name": "Cerritos College",
+  "domain": "cerritos.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 111939,
+  "name": "Chaffey College",
+  "domain": "chaffey.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 454227,
+  "name": "Chamberlain University-Illinois",
+  "domain": "chamberlain.edu",
+  "state": "IL",
+  "control": "private for-profit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 199139,
+  "name": "University of North Carolina at Charlotte",
+  "domain": "charlotte.edu",
+  "state": "NC",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 217882,
+  "name": "Clemson University",
+  "domain": "clemson.edu",
+  "state": "SC",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 144865,
+  "name": "College of DuPage",
+  "domain": "cod.edu",
+  "state": "IL",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 247834,
+  "name": "Collin County Community College District",
+  "domain": "collin.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 126614,
+  "name": "University of Colorado Boulder",
+  "domain": "colorado.edu",
+  "state": "CO",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 126827,
+  "name": "Colorado Technical University-Colorado Springs",
+  "domain": "coloradotech.edu",
+  "state": "CO",
+  "control": "private for-profit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 126818,
+  "name": "Colorado State University-Fort Collins",
+  "domain": "colostate.edu",
+  "state": "CO",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 190150,
+  "name": "Columbia University in the City of New York",
+  "domain": "columbia.edu",
+  "state": "NY",
+  "control": "private nonprofit",
+  "split": "dev"
+ },
+ {
+  "unitid": 190415,
+  "name": "Cornell University",
+  "domain": "cornell.edu",
+  "state": "NY",
+  "control": "private nonprofit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 198260,
+  "name": "Central Piedmont Community College",
+  "domain": "cpcc.edu",
+  "state": "NC",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 110529,
+  "name": "California State Polytechnic University-Pomona",
+  "domain": "cpp.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 202222,
+  "name": "Columbus State Community College",
+  "domain": "cscc.edu",
+  "state": "OH",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 182005,
+  "name": "College of Southern Nevada",
+  "domain": "csn.edu",
+  "state": "NV",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 110583,
+  "name": "California State University-Long Beach",
+  "domain": "csulb.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 110608,
+  "name": "California State University-Northridge",
+  "domain": "csun.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 110617,
+  "name": "California State University-Sacramento",
+  "domain": "csus.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 129367,
+  "name": "Connecticut State Community College",
+  "domain": "ctstate.edu",
+  "state": "CT",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 190512,
+  "name": "CUNY Bernard M Baruch College",
+  "domain": "cuny.edu",
+  "state": "NY",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 224615,
+  "name": "Dallas College",
+  "domain": "dallascollege.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 122658,
+  "name": "San Joaquin Delta College",
+  "domain": "deltacollege.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 144740,
+  "name": "DePaul University",
+  "domain": "depaul.edu",
+  "state": "IL",
+  "control": "private nonprofit",
+  "split": "dev"
+ },
+ {
+  "unitid": 482477,
+  "name": "DeVry University-Illinois",
+  "domain": "devry.edu",
+  "state": "IL",
+  "control": "private for-profit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 153214,
+  "name": "Des Moines Area Community College",
+  "domain": "dmacc.edu",
+  "state": "IA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 212054,
+  "name": "Drexel University",
+  "domain": "drexel.edu",
+  "state": "PA",
+  "control": "private nonprofit",
+  "split": "dev"
+ },
+ {
+  "unitid": 198464,
+  "name": "East Carolina University",
+  "domain": "ecu.edu",
+  "state": "NC",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 113856,
+  "name": "East Los Angeles College",
+  "domain": "elac.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 113980,
+  "name": "El Camino Community College District",
+  "domain": "elcamino.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 224642,
+  "name": "El Paso Community College",
+  "domain": "epcc.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 133669,
+  "name": "Florida Atlantic University",
+  "domain": "fau.edu",
+  "state": "FL",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 133951,
+  "name": "Florida International University",
+  "domain": "fiu.edu",
+  "state": "FL",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 114789,
+  "name": "Fresno City College",
+  "domain": "fresnocitycollege.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 110556,
+  "name": "California State University-Fresno",
+  "domain": "fresnostate.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 127200,
+  "name": "Front Range Community College",
+  "domain": "frontrange.edu",
+  "state": "CO",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 133702,
+  "name": "Florida State College at Jacksonville",
+  "domain": "fscj.edu",
+  "state": "FL",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 134097,
+  "name": "Florida State University",
+  "domain": "fsu.edu",
+  "state": "FL",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 110565,
+  "name": "California State University-Fullerton",
+  "domain": "fullerton.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 134237,
+  "name": "Full Sail University",
+  "domain": "fullsail.edu",
+  "state": "FL",
+  "control": "private for-profit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 139755,
+  "name": "Georgia Institute of Technology-Main Campus",
+  "domain": "gatech.edu",
+  "state": "GA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 104717,
+  "name": "Grand Canyon University",
+  "domain": "gcu.edu",
+  "state": "AZ",
+  "control": "private for-profit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 131496,
+  "name": "Georgetown University",
+  "domain": "georgetown.edu",
+  "state": "DC",
+  "control": "private nonprofit",
+  "split": "dev"
+ },
+ {
+  "unitid": 139931,
+  "name": "Georgia Southern University",
+  "domain": "georgiasouthern.edu",
+  "state": "GA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 232186,
+  "name": "George Mason University",
+  "domain": "gmu.edu",
+  "state": "VA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 139940,
+  "name": "Georgia State University",
+  "domain": "gsu.edu",
+  "state": "GA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 170082,
+  "name": "Grand Valley State University",
+  "domain": "gvsu.edu",
+  "state": "MI",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 131469,
+  "name": "George Washington University",
+  "domain": "gwu.edu",
+  "state": "DC",
+  "control": "private nonprofit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 166027,
+  "name": "Harvard University",
+  "domain": "harvard.edu",
+  "state": "MA",
+  "control": "private nonprofit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 141574,
+  "name": "University of Hawaii at Manoa",
+  "domain": "hawaii.edu",
+  "state": "HI",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 134495,
+  "name": "Hillsborough Community College",
+  "domain": "hccfl.edu",
+  "state": "FL",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 225423,
+  "name": "Houston Community College",
+  "domain": "hccs.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 153603,
+  "name": "Iowa State University",
+  "domain": "iastate.edu",
+  "state": "IA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 145637,
+  "name": "University of Illinois Urbana-Champaign",
+  "domain": "illinois.edu",
+  "state": "IL",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 145813,
+  "name": "Illinois State University",
+  "domain": "illinoisstate.edu",
+  "state": "IL",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 151111,
+  "name": "Indiana University-Indianapolis",
+  "domain": "iu.edu",
+  "state": "IN",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 150987,
+  "name": "Ivy Tech Community College",
+  "domain": "ivytech.edu",
+  "state": "IN",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 162928,
+  "name": "Johns Hopkins University",
+  "domain": "jhu.edu",
+  "state": "MD",
+  "control": "private nonprofit",
+  "split": "dev"
+ },
+ {
+  "unitid": 232423,
+  "name": "James Madison University",
+  "domain": "jmu.edu",
+  "state": "VA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 155399,
+  "name": "Kansas State University",
+  "domain": "k-state.edu",
+  "state": "KS",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 135081,
+  "name": "Keiser University-Ft Lauderdale",
+  "domain": "keiseruniversity.edu",
+  "state": "FL",
+  "control": "private nonprofit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 486840,
+  "name": "Kennesaw State University",
+  "domain": "kennesaw.edu",
+  "state": "GA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 203517,
+  "name": "Kent State University at Kent",
+  "domain": "kent.edu",
+  "state": "OH",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 155317,
+  "name": "University of Kansas",
+  "domain": "ku.edu",
+  "state": "KS",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 117645,
+  "name": "Long Beach City College",
+  "domain": "lbcc.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 232557,
+  "name": "Liberty University",
+  "domain": "liberty.edu",
+  "state": "VA",
+  "control": "private nonprofit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 227182,
+  "name": "Lone Star College System",
+  "domain": "lonestar.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 109208,
+  "name": "American River College",
+  "domain": "losrios.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 157289,
+  "name": "University of Louisville",
+  "domain": "louisville.edu",
+  "state": "KY",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 159391,
+  "name": "Louisiana State University and Agricultural & Mechanical College",
+  "domain": "lsu.edu",
+  "state": "LA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 135717,
+  "name": "Miami Dade College",
+  "domain": "mdc.edu",
+  "state": "FL",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 220862,
+  "name": "University of Memphis",
+  "domain": "memphis.edu",
+  "state": "TN",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 178396,
+  "name": "University of Missouri-Columbia",
+  "domain": "missouri.edu",
+  "state": "MO",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 179566,
+  "name": "Missouri State University-Springfield",
+  "domain": "missouristate.edu",
+  "state": "MO",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 185590,
+  "name": "Montclair State University",
+  "domain": "montclair.edu",
+  "state": "NJ",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 176080,
+  "name": "Mississippi State University",
+  "domain": "msstate.edu",
+  "state": "MS",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 171100,
+  "name": "Michigan State University",
+  "domain": "msu.edu",
+  "state": "MI",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 119164,
+  "name": "Mt San Antonio College",
+  "domain": "mtsac.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 220978,
+  "name": "Middle Tennessee State University",
+  "domain": "mtsu.edu",
+  "state": "TN",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 105330,
+  "name": "Northern Arizona University",
+  "domain": "nau.edu",
+  "state": "AZ",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 199193,
+  "name": "North Carolina State University at Raleigh",
+  "domain": "ncsu.edu",
+  "state": "NC",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 167358,
+  "name": "Northeastern University",
+  "domain": "northeastern.edu",
+  "state": "MA",
+  "control": "private nonprofit",
+  "split": "dev"
+ },
+ {
+  "unitid": 147767,
+  "name": "Northwestern University",
+  "domain": "northwestern.edu",
+  "state": "IL",
+  "control": "private nonprofit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 136215,
+  "name": "Nova Southeastern University",
+  "domain": "nova.edu",
+  "state": "FL",
+  "control": "private nonprofit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 119605,
+  "name": "National University",
+  "domain": "nu.edu",
+  "state": "CA",
+  "control": "private nonprofit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 242972,
+  "name": "NUC University",
+  "domain": "nuc.edu",
+  "state": "PR",
+  "control": "private for-profit",
+  "split": "dev"
+ },
+ {
+  "unitid": 232946,
+  "name": "Northern Virginia Community College",
+  "domain": "nvcc.edu",
+  "state": "VA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 193900,
+  "name": "New York University",
+  "domain": "nyu.edu",
+  "state": "NY",
+  "control": "private nonprofit",
+  "split": "dev"
+ },
+ {
+  "unitid": 232982,
+  "name": "Old Dominion University",
+  "domain": "odu.edu",
+  "state": "VA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 204857,
+  "name": "Ohio University-Main Campus",
+  "domain": "ohio.edu",
+  "state": "OH",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 207388,
+  "name": "Oklahoma State University-Main Campus",
+  "domain": "okstate.edu",
+  "state": "OK",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 176017,
+  "name": "University of Mississippi",
+  "domain": "olemiss.edu",
+  "state": "MS",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 209542,
+  "name": "Oregon State University",
+  "domain": "oregonstate.edu",
+  "state": "OR",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 204796,
+  "name": "Ohio State University-Main Campus",
+  "domain": "osu.edu",
+  "state": "OH",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 207500,
+  "name": "University of Oklahoma-Norman Campus",
+  "domain": "ou.edu",
+  "state": "OK",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 136358,
+  "name": "Palm Beach State College",
+  "domain": "palmbeachstate.edu",
+  "state": "FL",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 121044,
+  "name": "Pasadena City College",
+  "domain": "pasadena.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 209746,
+  "name": "Portland Community College",
+  "domain": "pcc.edu",
+  "state": "OR",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 484613,
+  "name": "University of Phoenix-Arizona",
+  "domain": "phoenix.edu",
+  "state": "AZ",
+  "control": "private for-profit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 215293,
+  "name": "University of Pittsburgh-Pittsburgh Campus",
+  "domain": "pitt.edu",
+  "state": "PA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 214777,
+  "name": "Pennsylvania State University-Main Campus",
+  "domain": "psu.edu",
+  "state": "PA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 243780,
+  "name": "Purdue University-Main Campus",
+  "domain": "purdue.edu",
+  "state": "IN",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 489779,
+  "name": "Purdue University Global",
+  "domain": "purdueglobal.edu",
+  "state": "IN",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 121901,
+  "name": "Riverside City College",
+  "domain": "rcc.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 184782,
+  "name": "Rowan University",
+  "domain": "rowan.edu",
+  "state": "NJ",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 186380,
+  "name": "Rutgers University-New Brunswick",
+  "domain": "rutgers.edu",
+  "state": "NJ",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 121619,
+  "name": "Santa Ana College",
+  "domain": "sac.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 122205,
+  "name": "Saddleback College",
+  "domain": "saddleback.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 227979,
+  "name": "San Jacinto Community College",
+  "domain": "sanjac.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 218663,
+  "name": "University of South Carolina-Columbia",
+  "domain": "sc.edu",
+  "state": "SC",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 122409,
+  "name": "San Diego State University",
+  "domain": "sdsu.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 122597,
+  "name": "San Francisco State University",
+  "domain": "sfsu.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 227881,
+  "name": "Sam Houston State University",
+  "domain": "shsu.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 122755,
+  "name": "San Jose State University",
+  "domain": "sjsu.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 230746,
+  "name": "Salt Lake Community College",
+  "domain": "slcc.edu",
+  "state": "UT",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 122977,
+  "name": "Santa Monica College",
+  "domain": "smc.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 183026,
+  "name": "Southern New Hampshire University",
+  "domain": "snhu.edu",
+  "state": "NH",
+  "control": "private nonprofit",
+  "split": "dev"
+ },
+ {
+  "unitid": 409315,
+  "name": "South Texas College",
+  "domain": "southtexascollege.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 137078,
+  "name": "St Petersburg College",
+  "domain": "spcollege.edu",
+  "state": "FL",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 196097,
+  "name": "Stony Brook University",
+  "domain": "stonybrook.edu",
+  "state": "NY",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 123800,
+  "name": "Southwestern College",
+  "domain": "swccd.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 196413,
+  "name": "Syracuse University",
+  "domain": "syracuse.edu",
+  "state": "NY",
+  "control": "private nonprofit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 228723,
+  "name": "Texas A&M University-College Station",
+  "domain": "tamu.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 228547,
+  "name": "Tarrant County College District",
+  "domain": "tccd.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 216339,
+  "name": "Temple University",
+  "domain": "temple.edu",
+  "state": "PA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 229115,
+  "name": "Texas Tech University",
+  "domain": "ttu.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 228459,
+  "name": "Texas State University",
+  "domain": "txst.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 100751,
+  "name": "The University of Alabama",
+  "domain": "ua.edu",
+  "state": "AL",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 100663,
+  "name": "University of Alabama at Birmingham",
+  "domain": "uab.edu",
+  "state": "AL",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 154022,
+  "name": "Ashford University",
+  "domain": "uagc.edu",
+  "state": "CA",
+  "control": "private for-profit",
+  "split": "dev"
+ },
+ {
+  "unitid": 106397,
+  "name": "University of Arkansas",
+  "domain": "uark.edu",
+  "state": "AR",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 201885,
+  "name": "University of Cincinnati-Main Campus",
+  "domain": "uc.edu",
+  "state": "OH",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 110644,
+  "name": "University of California-Davis",
+  "domain": "ucdavis.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 126562,
+  "name": "University of Colorado Denver/Anschutz Medical Campus",
+  "domain": "ucdenver.edu",
+  "state": "CO",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 132903,
+  "name": "University of Central Florida",
+  "domain": "ucf.edu",
+  "state": "FL",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 110653,
+  "name": "University of California-Irvine",
+  "domain": "uci.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 110662,
+  "name": "University of California-Los Angeles",
+  "domain": "ucla.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 129020,
+  "name": "University of Connecticut",
+  "domain": "uconn.edu",
+  "state": "CT",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 110671,
+  "name": "University of California-Riverside",
+  "domain": "ucr.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 110705,
+  "name": "University of California-Santa Barbara",
+  "domain": "ucsb.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 110680,
+  "name": "University of California-San Diego",
+  "domain": "ucsd.edu",
+  "state": "CA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 156541,
+  "name": "University of the Cumberlands",
+  "domain": "ucumberlands.edu",
+  "state": "KY",
+  "control": "private nonprofit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 130943,
+  "name": "University of Delaware",
+  "domain": "udel.edu",
+  "state": "DE",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 134130,
+  "name": "University of Florida",
+  "domain": "ufl.edu",
+  "state": "FL",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 139959,
+  "name": "University of Georgia",
+  "domain": "uga.edu",
+  "state": "GA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 225511,
+  "name": "University of Houston",
+  "domain": "uh.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 145600,
+  "name": "University of Illinois Chicago",
+  "domain": "uic.edu",
+  "state": "IL",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 153658,
+  "name": "University of Iowa",
+  "domain": "uiowa.edu",
+  "state": "IA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 157085,
+  "name": "University of Kentucky",
+  "domain": "uky.edu",
+  "state": "KY",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 166629,
+  "name": "University of Massachusetts-Amherst",
+  "domain": "umass.edu",
+  "state": "MA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 163286,
+  "name": "University of Maryland-College Park",
+  "domain": "umd.edu",
+  "state": "MD",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 163204,
+  "name": "University of Maryland Global Campus",
+  "domain": "umgc.edu",
+  "state": "MD",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 170976,
+  "name": "University of Michigan-Ann Arbor",
+  "domain": "umich.edu",
+  "state": "MI",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 174066,
+  "name": "University of Minnesota-Twin Cities",
+  "domain": "umn.edu",
+  "state": "MN",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 199120,
+  "name": "University of North Carolina at Chapel Hill",
+  "domain": "unc.edu",
+  "state": "NC",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 181464,
+  "name": "University of Nebraska-Lincoln",
+  "domain": "unl.edu",
+  "state": "NE",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 182281,
+  "name": "University of Nevada-Las Vegas",
+  "domain": "unlv.edu",
+  "state": "NV",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 187985,
+  "name": "University of New Mexico-Main Campus",
+  "domain": "unm.edu",
+  "state": "NM",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 182290,
+  "name": "University of Nevada-Reno",
+  "domain": "unr.edu",
+  "state": "NV",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 227216,
+  "name": "University of North Texas",
+  "domain": "unt.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 488846,
+  "name": "University of the People",
+  "domain": "uopeople.edu",
+  "state": "CA",
+  "control": "private nonprofit",
+  "split": "dev"
+ },
+ {
+  "unitid": 209551,
+  "name": "University of Oregon",
+  "domain": "uoregon.edu",
+  "state": "OR",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 215062,
+  "name": "University of Pennsylvania",
+  "domain": "upenn.edu",
+  "state": "PA",
+  "control": "private nonprofit",
+  "split": "dev"
+ },
+ {
+  "unitid": 123961,
+  "name": "University of Southern California",
+  "domain": "usc.edu",
+  "state": "CA",
+  "control": "private nonprofit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 137351,
+  "name": "University of South Florida",
+  "domain": "usf.edu",
+  "state": "FL",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 230728,
+  "name": "Utah State University",
+  "domain": "usu.edu",
+  "state": "UT",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 228769,
+  "name": "The University of Texas at Arlington",
+  "domain": "uta.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 230764,
+  "name": "University of Utah",
+  "domain": "utah.edu",
+  "state": "UT",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 228787,
+  "name": "The University of Texas at Dallas",
+  "domain": "utdallas.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 228796,
+  "name": "The University of Texas at El Paso",
+  "domain": "utep.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 228778,
+  "name": "The University of Texas at Austin",
+  "domain": "utexas.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 221759,
+  "name": "The University of Tennessee-Knoxville",
+  "domain": "utk.edu",
+  "state": "TN",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 227368,
+  "name": "The University of Texas Rio Grande Valley",
+  "domain": "utrgv.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 229027,
+  "name": "The University of Texas at San Antonio",
+  "domain": "utsa.edu",
+  "state": "TX",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 230737,
+  "name": "Utah Valley University",
+  "domain": "uvu.edu",
+  "state": "UT",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 240453,
+  "name": "University of Wisconsin-Milwaukee",
+  "domain": "uwm.edu",
+  "state": "WI",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 138187,
+  "name": "Valencia College",
+  "domain": "valenciacollege.edu",
+  "state": "FL",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 234030,
+  "name": "Virginia Commonwealth University",
+  "domain": "vcu.edu",
+  "state": "VA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 234076,
+  "name": "University of Virginia-Main Campus",
+  "domain": "virginia.edu",
+  "state": "VA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 233921,
+  "name": "Virginia Polytechnic Institute and State University",
+  "domain": "vt.edu",
+  "state": "VA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 199856,
+  "name": "Wake Technical Community College",
+  "domain": "waketech.edu",
+  "state": "NC",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 125231,
+  "name": "Walden University",
+  "domain": "waldenu.edu",
+  "state": "MN",
+  "control": "private for-profit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 236948,
+  "name": "University of Washington-Seattle Campus",
+  "domain": "washington.edu",
+  "state": "WA",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 172644,
+  "name": "Wayne State University",
+  "domain": "wayne.edu",
+  "state": "MI",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 230782,
+  "name": "Weber State University",
+  "domain": "weber.edu",
+  "state": "UT",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 433387,
+  "name": "Western Governors University",
+  "domain": "wgu.edu",
+  "state": "UT",
+  "control": "private nonprofit",
+  "split": "heldout"
+ },
+ {
+  "unitid": 240444,
+  "name": "University of Wisconsin-Madison",
+  "domain": "wisc.edu",
+  "state": "WI",
+  "control": "public",
+  "split": "dev"
+ },
+ {
+  "unitid": 236939,
+  "name": "Washington State University",
+  "domain": "wsu.edu",
+  "state": "WA",
+  "control": "public",
+  "split": "heldout"
+ },
+ {
+  "unitid": 238032,
+  "name": "West Virginia University",
+  "domain": "wvu.edu",
+  "state": "WV",
+  "control": "public",
+  "split": "dev"
+ }
+]

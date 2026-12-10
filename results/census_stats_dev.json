@@ -1,0 +1,2000 @@
+{
+ "scannedOn": "2026-12-10",
+ "rulesVersion": "1.0.0",
+ "subset": "dev",
+ "headline": {
+  "schools": 101,
+  "generated": 46698,
+  "errors": 0,
+  "live": 5993,
+  "warn": 517,
+  "warnMail": 291,
+  "watch": 1158,
+  "own": 136,
+  "schoolsWithWarn": 91,
+  "schoolsWithOwn": 49,
+  "medianWarn": 4
+ },
+ "kinds": [
+  {
+   "kind": "tld-swap",
+   "label": "Other ending (.com…)",
+   "generated": 1717,
+   "live": 944,
+   "liveShare": 0.5497961560861968
+  },
+  {
+   "kind": "typo",
+   "label": "Typo",
+   "generated": 19552,
+   "live": 4125,
+   "liveShare": 0.21097585924713586
+  },
+  {
+   "kind": "edu-embed",
+   "label": "\"edu\" in the name",
+   "generated": 3232,
+   "live": 161,
+   "liveShare": 0.04981435643564357
+  },
+  {
+   "kind": "service-word",
+   "label": "Service word",
+   "generated": 21917,
+   "live": 763,
+   "liveShare": 0.03481315873522836
+  },
+  {
+   "kind": "idn-homoglyph",
+   "label": "Cyrillic letters",
+   "generated": 280,
+   "live": 0,
+   "liveShare": 0
+  }
+ ],
+ "hist": [
+  {
+   "bin": "0",
+   "schools": 10
+  },
+  {
+   "bin": "1–2",
+   "schools": 21
+  },
+  {
+   "bin": "3–5",
+   "schools": 37
+  },
+  {
+   "bin": "6–10",
+   "schools": 19
+  },
+  {
+   "bin": "11+",
+   "schools": 14
+  }
+ ],
+ "schools": [
+  {
+   "name": "Northwest Vista College",
+   "domain": "alamo.edu",
+   "split": "dev",
+   "generated": 435,
+   "live": 93,
+   "warn": 5,
+   "watch": 12,
+   "noise": 59,
+   "own": 17,
+   "mail": 3,
+   "warnNames": [
+    "edualamo.com",
+    "loginalamo.com",
+    "alamo-it.com",
+    "alamohelp.com",
+    "alamosecure.com"
+   ]
+  },
+  {
+   "name": "Auburn University",
+   "domain": "auburn.edu",
+   "split": "dev",
+   "generated": 479,
+   "live": 54,
+   "warn": 9,
+   "watch": 16,
+   "noise": 28,
+   "own": 1,
+   "mail": 4,
+   "warnNames": [
+    "auburnmail.com",
+    "my-auburn.com",
+    "itauburn.com",
+    "auburnpayroll.com",
+    "payrollauburn.com",
+    "auburnhr.com",
+    "auburnstudent.com",
+    "libraryauburn.com",
+    "auburnpay.com"
+   ]
+  },
+  {
+   "name": "Austin Community College District",
+   "domain": "austincc.edu",
+   "split": "dev",
+   "generated": 547,
+   "live": 19,
+   "warn": 2,
+   "watch": 3,
+   "noise": 12,
+   "own": 2,
+   "mail": 0,
+   "warnNames": [
+    "austindc.com",
+    "austinsc.com"
+   ]
+  },
+  {
+   "name": "Baylor University",
+   "domain": "baylor.edu",
+   "split": "dev",
+   "generated": 469,
+   "live": 58,
+   "warn": 4,
+   "watch": 10,
+   "noise": 40,
+   "own": 4,
+   "mail": 3,
+   "warnNames": [
+    "baylor.app",
+    "baylor-edu.org",
+    "baylormail.com",
+    "baylorpay.com"
+   ]
+  },
+  {
+   "name": "Ball State University",
+   "domain": "bsu.edu",
+   "split": "dev",
+   "generated": 377,
+   "live": 91,
+   "warn": 4,
+   "watch": 12,
+   "noise": 75,
+   "own": 0,
+   "mail": 1,
+   "warnNames": [
+    "bsuedu.com",
+    "bsuedu.org",
+    "bsumail.com",
+    "bsumy.com"
+   ]
+  },
+  {
+   "name": "Boston University",
+   "domain": "bu.edu",
+   "split": "dev",
+   "generated": 336,
+   "live": 83,
+   "warn": 8,
+   "watch": 28,
+   "noise": 47,
+   "own": 0,
+   "mail": 3,
+   "warnNames": [
+    "bu.app",
+    "bu.xyz",
+    "bu.academy",
+    "buhelp.com",
+    "busecure.com",
+    "bustudents.com",
+    "pay-bu.com",
+    "wwwbu.com"
+   ]
+  },
+  {
+   "name": "University at Buffalo",
+   "domain": "buffalo.edu",
+   "split": "dev",
+   "generated": 506,
+   "live": 76,
+   "warn": 13,
+   "watch": 24,
+   "noise": 37,
+   "own": 2,
+   "mail": 8,
+   "warnNames": [
+    "buffalo.app",
+    "buffaloportal.com",
+    "buffalo-mail.com",
+    "mailbuffalo.com",
+    "buffalo-my.com",
+    "itbuffalo.com",
+    "buffalohelpdesk.com",
+    "buffalo-support.com",
+    "buffalosupport.com",
+    "payrollbuffalo.com",
+    "buffalohr.com",
+    "hrbuffalo.com",
+    "buffaio.com"
+   ]
+  },
+  {
+   "name": "Brigham Young University",
+   "domain": "byu.edu",
+   "split": "dev",
+   "generated": 367,
+   "live": 82,
+   "warn": 4,
+   "watch": 18,
+   "noise": 58,
+   "own": 2,
+   "mail": 3,
+   "warnNames": [
+    "byu-edu.org",
+    "byu-alumni.org",
+    "byupay.com",
+    "duobyu.com"
+   ]
+  },
+  {
+   "name": "Brigham Young University-Idaho",
+   "domain": "byui.edu",
+   "split": "dev",
+   "generated": 404,
+   "live": 60,
+   "warn": 1,
+   "watch": 4,
+   "noise": 54,
+   "own": 1,
+   "mail": 1,
+   "warnNames": [
+    "byui.online"
+   ]
+  },
+  {
+   "name": "California Polytechnic State University-San Luis Obispo",
+   "domain": "calpoly.edu",
+   "split": "dev",
+   "generated": 491,
+   "live": 22,
+   "warn": 0,
+   "watch": 7,
+   "noise": 12,
+   "own": 3,
+   "mail": 0,
+   "warnNames": []
+  },
+  {
+   "name": "California State University-Los Angeles",
+   "domain": "calstatela.edu",
+   "split": "dev",
+   "generated": 614,
+   "live": 6,
+   "warn": 1,
+   "watch": 2,
+   "noise": 3,
+   "own": 0,
+   "mail": 0,
+   "warnNames": [
+    "calstatela.online"
+   ]
+  },
+  {
+   "name": "Clemson University",
+   "domain": "clemson.edu",
+   "split": "dev",
+   "generated": 510,
+   "live": 42,
+   "warn": 8,
+   "watch": 8,
+   "noise": 26,
+   "own": 0,
+   "mail": 5,
+   "warnNames": [
+    "clemson.info",
+    "clemson.university",
+    "clemsonedu.org",
+    "clemsoncanvas.com",
+    "myclemson.com",
+    "clemsoncareers.com",
+    "clemsonpay.com",
+    "clernson.com"
+   ]
+  },
+  {
+   "name": "Collin County Community College District",
+   "domain": "collin.edu",
+   "split": "dev",
+   "generated": 463,
+   "live": 66,
+   "warn": 2,
+   "watch": 9,
+   "noise": 54,
+   "own": 1,
+   "mail": 2,
+   "warnNames": [
+    "collinmail.com",
+    "collin-it.com"
+   ]
+  },
+  {
+   "name": "University of Colorado Boulder",
+   "domain": "colorado.edu",
+   "split": "dev",
+   "generated": 553,
+   "live": 89,
+   "warn": 11,
+   "watch": 47,
+   "noise": 30,
+   "own": 1,
+   "mail": 4,
+   "warnNames": [
+    "colorado.school",
+    "colorado-mail.com",
+    "coloradohr.com",
+    "hrcolorado.com",
+    "coloradosecure.com",
+    "secure-colorado.com",
+    "coilorado.com",
+    "coorado.com",
+    "comorado.com",
+    "colodado.com",
+    "color-ado.com"
+   ]
+  },
+  {
+   "name": "Colorado State University-Fort Collins",
+   "domain": "colostate.edu",
+   "split": "dev",
+   "generated": 586,
+   "live": 13,
+   "warn": 3,
+   "watch": 4,
+   "noise": 6,
+   "own": 0,
+   "mail": 3,
+   "warnNames": [
+    "clostate.com",
+    "comostate.com",
+    "colortate.com"
+   ]
+  },
+  {
+   "name": "Columbia University in the City of New York",
+   "domain": "columbia.edu",
+   "split": "dev",
+   "generated": 544,
+   "live": 110,
+   "warn": 23,
+   "watch": 39,
+   "noise": 26,
+   "own": 22,
+   "mail": 11,
+   "warnNames": [
+    "columbia.college",
+    "columbia-edu.com",
+    "columbia-edu.net",
+    "columbiaedu.org",
+    "columbiaedu.info",
+    "columbia-edu.info",
+    "canvas-columbia.com",
+    "canvascolumbia.com",
+    "it-columbia.com",
+    "itcolumbia.com",
+    "columbia-support.com",
+    "columbiasupport.com",
+    "columbiahr.com",
+    "columbia-alumni.org",
+    "columbiapay.com",
+    "folumbia.com",
+    "colummbia.com",
+    "columgia.com",
+    "columbiia.com",
+    "columbii.com",
+    "columbi-a.com",
+    "coiumbia.com",
+    "colurnbia.com"
+   ]
+  },
+  {
+   "name": "Central Piedmont Community College",
+   "domain": "cpcc.edu",
+   "split": "dev",
+   "generated": 390,
+   "live": 76,
+   "warn": 3,
+   "watch": 6,
+   "noise": 64,
+   "own": 3,
+   "mail": 2,
+   "warnNames": [
+    "cpcc.info",
+    "cpcc.online",
+    "mycpcc.com"
+   ]
+  },
+  {
+   "name": "Columbus State Community College",
+   "domain": "cscc.edu",
+   "split": "dev",
+   "generated": 404,
+   "live": 87,
+   "warn": 5,
+   "watch": 6,
+   "noise": 74,
+   "own": 2,
+   "mail": 3,
+   "warnNames": [
+    "cscc.online",
+    "cscc.site",
+    "cscc.xyz",
+    "csccedu.com",
+    "csccmy.com"
+   ]
+  },
+  {
+   "name": "California State University-Northridge",
+   "domain": "csun.edu",
+   "split": "dev",
+   "generated": 410,
+   "live": 75,
+   "warn": 2,
+   "watch": 8,
+   "noise": 65,
+   "own": 0,
+   "mail": 1,
+   "warnNames": [
+    "csun.online",
+    "csun.site"
+   ]
+  },
+  {
+   "name": "CUNY Bernard M Baruch College",
+   "domain": "cuny.edu",
+   "split": "dev",
+   "generated": 402,
+   "live": 65,
+   "warn": 4,
+   "watch": 5,
+   "noise": 56,
+   "own": 0,
+   "mail": 3,
+   "warnNames": [
+    "cuny.app",
+    "cuny-edu.com",
+    "cuny-portal.org",
+    "cunyit.com"
+   ]
+  },
+  {
+   "name": "San Joaquin Delta College",
+   "domain": "deltacollege.edu",
+   "split": "dev",
+   "generated": 684,
+   "live": 5,
+   "warn": 1,
+   "watch": 2,
+   "noise": 2,
+   "own": 0,
+   "mail": 0,
+   "warnNames": [
+    "deltacollege.net"
+   ]
+  },
+  {
+   "name": "DePaul University",
+   "domain": "depaul.edu",
+   "split": "dev",
+   "generated": 471,
+   "live": 41,
+   "warn": 2,
+   "watch": 5,
+   "noise": 33,
+   "own": 1,
+   "mail": 0,
+   "warnNames": [
+    "depaul.app",
+    "depaul-edu.org"
+   ]
+  },
+  {
+   "name": "Des Moines Area Community College",
+   "domain": "dmacc.edu",
+   "split": "dev",
+   "generated": 431,
+   "live": 54,
+   "warn": 1,
+   "watch": 1,
+   "noise": 51,
+   "own": 1,
+   "mail": 0,
+   "warnNames": [
+    "dmaccit.com"
+   ]
+  },
+  {
+   "name": "Drexel University",
+   "domain": "drexel.edu",
+   "split": "dev",
+   "generated": 473,
+   "live": 53,
+   "warn": 1,
+   "watch": 10,
+   "noise": 35,
+   "own": 7,
+   "mail": 1,
+   "warnNames": [
+    "drexel-edu.com"
+   ]
+  },
+  {
+   "name": "East Carolina University",
+   "domain": "ecu.edu",
+   "split": "dev",
+   "generated": 376,
+   "live": 98,
+   "warn": 11,
+   "watch": 14,
+   "noise": 71,
+   "own": 2,
+   "mail": 6,
+   "warnNames": [
+    "ecu.education",
+    "ecuedu.com",
+    "ecuedu.net",
+    "ecu-portal.com",
+    "ecuportal.com",
+    "ecumail.com",
+    "ecuhelp.com",
+    "helpecu.com",
+    "ecu-support.com",
+    "ecusupport.com",
+    "ecu-pay.com"
+   ]
+  },
+  {
+   "name": "East Los Angeles College",
+   "domain": "elac.edu",
+   "split": "dev",
+   "generated": 403,
+   "live": 74,
+   "warn": 4,
+   "watch": 6,
+   "noise": 64,
+   "own": 0,
+   "mail": 3,
+   "warnNames": [
+    "elac.info",
+    "elac.online",
+    "elacedu.com",
+    "elacit.com"
+   ]
+  },
+  {
+   "name": "El Camino Community College District",
+   "domain": "elcamino.edu",
+   "split": "dev",
+   "generated": 541,
+   "live": 32,
+   "warn": 2,
+   "watch": 20,
+   "noise": 10,
+   "own": 0,
+   "mail": 2,
+   "warnNames": [
+    "ellcamino.com",
+    "elcomino.com"
+   ]
+  },
+  {
+   "name": "El Paso Community College",
+   "domain": "epcc.edu",
+   "split": "dev",
+   "generated": 392,
+   "live": 74,
+   "warn": 4,
+   "watch": 5,
+   "noise": 64,
+   "own": 1,
+   "mail": 2,
+   "warnNames": [
+    "epcc.info",
+    "epcc-edu.com",
+    "epcc-edu.net",
+    "myepcc.com"
+   ]
+  },
+  {
+   "name": "Florida International University",
+   "domain": "fiu.edu",
+   "split": "dev",
+   "generated": 377,
+   "live": 83,
+   "warn": 6,
+   "watch": 10,
+   "noise": 66,
+   "own": 1,
+   "mail": 5,
+   "warnNames": [
+    "fiu.academy",
+    "fiu-edu.com",
+    "fiuedu.online",
+    "myfiu.com",
+    "fiuverify.com",
+    "fiupay.com"
+   ]
+  },
+  {
+   "name": "California State University-Fresno",
+   "domain": "fresnostate.edu",
+   "split": "dev",
+   "generated": 658,
+   "live": 9,
+   "warn": 3,
+   "watch": 5,
+   "noise": 1,
+   "own": 0,
+   "mail": 3,
+   "warnNames": [
+    "fresnostate.org",
+    "fresnostate-edu.org",
+    "fresnostatepay.com"
+   ]
+  },
+  {
+   "name": "Front Range Community College",
+   "domain": "frontrange.edu",
+   "split": "dev",
+   "generated": 615,
+   "live": 21,
+   "warn": 6,
+   "watch": 10,
+   "noise": 5,
+   "own": 0,
+   "mail": 3,
+   "warnNames": [
+    "frontrange.online",
+    "frontrangemail.com",
+    "frontrangesecure.com",
+    "frontrage.com",
+    "frontrance.com",
+    "frontranges.com"
+   ]
+  },
+  {
+   "name": "Florida State College at Jacksonville",
+   "domain": "fscj.edu",
+   "split": "dev",
+   "generated": 413,
+   "live": 58,
+   "warn": 3,
+   "watch": 2,
+   "noise": 52,
+   "own": 1,
+   "mail": 0,
+   "warnNames": [
+    "fscjmy.com",
+    "myfscj.com",
+    "fscjhr.com"
+   ]
+  },
+  {
+   "name": "Georgetown University",
+   "domain": "georgetown.edu",
+   "split": "dev",
+   "generated": 634,
+   "live": 27,
+   "warn": 4,
+   "watch": 14,
+   "noise": 9,
+   "own": 0,
+   "mail": 3,
+   "warnNames": [
+    "georgetownportal.com",
+    "georgetownpay.com",
+    "georgeton.com",
+    "georgetowm.com"
+   ]
+  },
+  {
+   "name": "George Mason University",
+   "domain": "gmu.edu",
+   "split": "dev",
+   "generated": 376,
+   "live": 83,
+   "warn": 6,
+   "watch": 7,
+   "noise": 70,
+   "own": 0,
+   "mail": 2,
+   "warnNames": [
+    "gmu.info",
+    "gmuedu.net",
+    "gmuedu.online",
+    "gmuit.com",
+    "gmulibrary.com",
+    "gmualumni.com"
+   ]
+  },
+  {
+   "name": "Georgia State University",
+   "domain": "gsu.edu",
+   "split": "dev",
+   "generated": 387,
+   "live": 97,
+   "warn": 6,
+   "watch": 11,
+   "noise": 80,
+   "own": 0,
+   "mail": 2,
+   "warnNames": [
+    "gsuedu.com",
+    "mygsu.com",
+    "gsuhr.com",
+    "gsustudent.com",
+    "gsucareers.com",
+    "gsujobs.com"
+   ]
+  },
+  {
+   "name": "Grand Valley State University",
+   "domain": "gvsu.edu",
+   "split": "dev",
+   "generated": 419,
+   "live": 60,
+   "warn": 0,
+   "watch": 4,
+   "noise": 56,
+   "own": 0,
+   "mail": 0,
+   "warnNames": []
+  },
+  {
+   "name": "University of Hawaii at Manoa",
+   "domain": "hawaii.edu",
+   "split": "dev",
+   "generated": 474,
+   "live": 96,
+   "warn": 11,
+   "watch": 34,
+   "noise": 51,
+   "own": 0,
+   "mail": 5,
+   "warnNames": [
+    "hawaii.education",
+    "hawaii-edu.com",
+    "eduhawaii.com",
+    "hawaiiedu.us",
+    "canvashawaii.com",
+    "help-hawaii.com",
+    "hawaii-help.org",
+    "hawaiihelpdesk.com",
+    "hrhawaii.com",
+    "hawaiisecure.com",
+    "libraryhawaii.com"
+   ]
+  },
+  {
+   "name": "Johns Hopkins University",
+   "domain": "jhu.edu",
+   "split": "dev",
+   "generated": 375,
+   "live": 75,
+   "warn": 3,
+   "watch": 9,
+   "noise": 58,
+   "own": 5,
+   "mail": 2,
+   "warnNames": [
+    "jhuedu.com",
+    "jhumail.com",
+    "jhuit.com"
+   ]
+  },
+  {
+   "name": "Kennesaw State University",
+   "domain": "kennesaw.edu",
+   "split": "dev",
+   "generated": 526,
+   "live": 13,
+   "warn": 2,
+   "watch": 7,
+   "noise": 4,
+   "own": 0,
+   "mail": 1,
+   "warnNames": [
+    "kennesaw.info",
+    "kennesawcareers.com"
+   ]
+  },
+  {
+   "name": "Lone Star College System",
+   "domain": "lonestar.edu",
+   "split": "dev",
+   "generated": 544,
+   "live": 69,
+   "warn": 16,
+   "watch": 28,
+   "noise": 25,
+   "own": 0,
+   "mail": 11,
+   "warnNames": [
+    "lonestar-edu.com",
+    "lonestaredu.co",
+    "lonestar-mail.com",
+    "lonestarcanvas.com",
+    "itlonestar.com",
+    "lonestar-hr.com",
+    "hrlonestar.com",
+    "lonestar-careers.com",
+    "lonestarcareers.com",
+    "lonestarscholarship.com",
+    "nonestar.com",
+    "londstar.com",
+    "lonetsar.com",
+    "lonestra.com",
+    "lonestard.com",
+    "lonestarf.com"
+   ]
+  },
+  {
+   "name": "American River College",
+   "domain": "losrios.edu",
+   "split": "dev",
+   "generated": 527,
+   "live": 15,
+   "warn": 0,
+   "watch": 1,
+   "noise": 13,
+   "own": 1,
+   "mail": 0,
+   "warnNames": []
+  },
+  {
+   "name": "University of Memphis",
+   "domain": "memphis.edu",
+   "split": "dev",
+   "generated": 506,
+   "live": 55,
+   "warn": 8,
+   "watch": 18,
+   "noise": 29,
+   "own": 0,
+   "mail": 4,
+   "warnNames": [
+    "portalmemphis.com",
+    "memphis-mail.com",
+    "my-memphis.com",
+    "helpmemphis.com",
+    "memphis-hr.com",
+    "alumnimemphis.com",
+    "memphisscholarship.com",
+    "mernphis.com"
+   ]
+  },
+  {
+   "name": "University of Missouri-Columbia",
+   "domain": "missouri.edu",
+   "split": "dev",
+   "generated": 563,
+   "live": 38,
+   "warn": 9,
+   "watch": 20,
+   "noise": 9,
+   "own": 0,
+   "mail": 4,
+   "warnNames": [
+    "missouri.app",
+    "missourimail.com",
+    "my-missouri.com",
+    "missouriit.com",
+    "helpmissouri.com",
+    "missouripayroll.com",
+    "securemissouri.com",
+    "missauri.com",
+    "missourii.com"
+   ]
+  },
+  {
+   "name": "Missouri State University-Springfield",
+   "domain": "missouristate.edu",
+   "split": "dev",
+   "generated": 744,
+   "live": 14,
+   "warn": 0,
+   "watch": 10,
+   "noise": 3,
+   "own": 1,
+   "mail": 0,
+   "warnNames": []
+  },
+  {
+   "name": "Montclair State University",
+   "domain": "montclair.edu",
+   "split": "dev",
+   "generated": 576,
+   "live": 30,
+   "warn": 10,
+   "watch": 9,
+   "noise": 10,
+   "own": 1,
+   "mail": 6,
+   "warnNames": [
+    "montclair.info",
+    "montclair.site",
+    "montclairedu.com",
+    "montclairmail.com",
+    "mointclair.com",
+    "montflair.com",
+    "mont-clair.com",
+    "montblair.com",
+    "montklair.com",
+    "montclaer.com"
+   ]
+  },
+  {
+   "name": "Mississippi State University",
+   "domain": "msstate.edu",
+   "split": "dev",
+   "generated": 510,
+   "live": 21,
+   "warn": 0,
+   "watch": 2,
+   "noise": 16,
+   "own": 3,
+   "mail": 0,
+   "warnNames": []
+  },
+  {
+   "name": "Michigan State University",
+   "domain": "msu.edu",
+   "split": "dev",
+   "generated": 375,
+   "live": 105,
+   "warn": 11,
+   "watch": 21,
+   "noise": 73,
+   "own": 0,
+   "mail": 6,
+   "warnNames": [
+    "msu.education",
+    "msu.academy",
+    "msuedu.net",
+    "msu-edu.org",
+    "msuedu.site",
+    "msulogin.com",
+    "msuportal.com",
+    "msumail.com",
+    "itmsu.com",
+    "msusupport.com",
+    "alumnimsu.com"
+   ]
+  },
+  {
+   "name": "Mt San Antonio College",
+   "domain": "mtsac.edu",
+   "split": "dev",
+   "generated": 437,
+   "live": 44,
+   "warn": 0,
+   "watch": 3,
+   "noise": 41,
+   "own": 0,
+   "mail": 0,
+   "warnNames": []
+  },
+  {
+   "name": "Middle Tennessee State University",
+   "domain": "mtsu.edu",
+   "split": "dev",
+   "generated": 409,
+   "live": 68,
+   "warn": 4,
+   "watch": 5,
+   "noise": 58,
+   "own": 1,
+   "mail": 4,
+   "warnNames": [
+    "mtsu.online",
+    "mtsu-edu.org",
+    "mtsumail.com",
+    "mtsualumni.com"
+   ]
+  },
+  {
+   "name": "Northern Arizona University",
+   "domain": "nau.edu",
+   "split": "dev",
+   "generated": 369,
+   "live": 95,
+   "warn": 12,
+   "watch": 16,
+   "noise": 66,
+   "own": 1,
+   "mail": 7,
+   "warnNames": [
+    "nauedu.com",
+    "nau-edu.com",
+    "nauedu.net",
+    "nauedu.org",
+    "nau-edu.org",
+    "nauedu.us",
+    "nauportal.com",
+    "nau-mail.com",
+    "nau-it.com",
+    "helpnau.com",
+    "naupay.com",
+    "paynau.com"
+   ]
+  },
+  {
+   "name": "Northeastern University",
+   "domain": "northeastern.edu",
+   "split": "dev",
+   "generated": 687,
+   "live": 20,
+   "warn": 7,
+   "watch": 8,
+   "noise": 5,
+   "own": 0,
+   "mail": 5,
+   "warnNames": [
+    "northeastern.app",
+    "northeasternedu.com",
+    "northeastern-edu.com",
+    "northeastern-edu.org",
+    "northeasternit.com",
+    "northeasternstudents.com",
+    "northeasten.com"
+   ]
+  },
+  {
+   "name": "NUC University",
+   "domain": "nuc.edu",
+   "split": "dev",
+   "generated": 369,
+   "live": 84,
+   "warn": 2,
+   "watch": 15,
+   "noise": 67,
+   "own": 0,
+   "mail": 2,
+   "warnNames": [
+    "nucsupport.com",
+    "nucpay.com"
+   ]
+  },
+  {
+   "name": "Northern Virginia Community College",
+   "domain": "nvcc.edu",
+   "split": "dev",
+   "generated": 390,
+   "live": 60,
+   "warn": 0,
+   "watch": 4,
+   "noise": 55,
+   "own": 1,
+   "mail": 0,
+   "warnNames": []
+  },
+  {
+   "name": "New York University",
+   "domain": "nyu.edu",
+   "split": "dev",
+   "generated": 365,
+   "live": 87,
+   "warn": 12,
+   "watch": 12,
+   "noise": 58,
+   "own": 5,
+   "mail": 7,
+   "warnNames": [
+    "nyu.college",
+    "nyuedu.com",
+    "nyu-edu.com",
+    "nyu-edu.net",
+    "nyuedu.org",
+    "nyu-edu.us",
+    "nyu-edu.info",
+    "nyumail.com",
+    "nyucanvas.com",
+    "nyuit.com",
+    "nyustudent.com",
+    "nyu-admissions.org"
+   ]
+  },
+  {
+   "name": "Old Dominion University",
+   "domain": "odu.edu",
+   "split": "dev",
+   "generated": 381,
+   "live": 82,
+   "warn": 3,
+   "watch": 14,
+   "noise": 62,
+   "own": 3,
+   "mail": 2,
+   "warnNames": [
+    "odu.info",
+    "odulibrary.com",
+    "odupay.com"
+   ]
+  },
+  {
+   "name": "Oklahoma State University-Main Campus",
+   "domain": "okstate.edu",
+   "split": "dev",
+   "generated": 512,
+   "live": 28,
+   "warn": 2,
+   "watch": 9,
+   "noise": 17,
+   "own": 0,
+   "mail": 1,
+   "warnNames": [
+    "okstate.education",
+    "0kstate.com"
+   ]
+  },
+  {
+   "name": "Oregon State University",
+   "domain": "oregonstate.edu",
+   "split": "dev",
+   "generated": 666,
+   "live": 11,
+   "warn": 2,
+   "watch": 4,
+   "noise": 4,
+   "own": 1,
+   "mail": 1,
+   "warnNames": [
+    "oregonstate-edu.org",
+    "oregonstater.com"
+   ]
+  },
+  {
+   "name": "Ohio State University-Main Campus",
+   "domain": "osu.edu",
+   "split": "dev",
+   "generated": 384,
+   "live": 106,
+   "warn": 12,
+   "watch": 14,
+   "noise": 80,
+   "own": 0,
+   "mail": 7,
+   "warnNames": [
+    "osu.xyz",
+    "osuedu.com",
+    "osu-edu.com",
+    "osu-edu.net",
+    "osuedu.org",
+    "osuedu.us",
+    "osumail.com",
+    "osuhelp.com",
+    "osustudents.com",
+    "osupay.com",
+    "payosu.com",
+    "osubursar.com"
+   ]
+  },
+  {
+   "name": "University of Oklahoma-Norman Campus",
+   "domain": "ou.edu",
+   "split": "dev",
+   "generated": 343,
+   "live": 85,
+   "warn": 8,
+   "watch": 30,
+   "noise": 47,
+   "own": 0,
+   "mail": 5,
+   "warnNames": [
+    "ou.app",
+    "ouportal.com",
+    "portal-ou.com",
+    "my-ou.com",
+    "helpou.com",
+    "accountou.com",
+    "ou-student.com",
+    "jobsou.com"
+   ]
+  },
+  {
+   "name": "Palm Beach State College",
+   "domain": "palmbeachstate.edu",
+   "split": "dev",
+   "generated": 746,
+   "live": 4,
+   "warn": 0,
+   "watch": 1,
+   "noise": 3,
+   "own": 0,
+   "mail": 0,
+   "warnNames": []
+  },
+  {
+   "name": "Pasadena City College",
+   "domain": "pasadena.edu",
+   "split": "dev",
+   "generated": 536,
+   "live": 34,
+   "warn": 4,
+   "watch": 17,
+   "noise": 13,
+   "own": 0,
+   "mail": 2,
+   "warnNames": [
+    "supportpasadena.com",
+    "pasaadena.com",
+    "pasarena.com",
+    "pasadona.com"
+   ]
+  },
+  {
+   "name": "Portland Community College",
+   "domain": "pcc.edu",
+   "split": "dev",
+   "generated": 355,
+   "live": 101,
+   "warn": 9,
+   "watch": 29,
+   "noise": 63,
+   "own": 0,
+   "mail": 5,
+   "warnNames": [
+    "pcc.info",
+    "pccedu.org",
+    "my-pcc.com",
+    "pcchr.com",
+    "pccsecure.com",
+    "secure-pcc.com",
+    "pcc-students.com",
+    "pcclibrary.com",
+    "pcc-jobs.com"
+   ]
+  },
+  {
+   "name": "Purdue University-Main Campus",
+   "domain": "purdue.edu",
+   "split": "dev",
+   "generated": 480,
+   "live": 39,
+   "warn": 3,
+   "watch": 12,
+   "noise": 23,
+   "own": 1,
+   "mail": 3,
+   "warnNames": [
+    "purdue-edu.co",
+    "purduestudent.com",
+    "purduepay.com"
+   ]
+  },
+  {
+   "name": "Rowan University",
+   "domain": "rowan.edu",
+   "split": "dev",
+   "generated": 436,
+   "live": 78,
+   "warn": 4,
+   "watch": 16,
+   "noise": 58,
+   "own": 0,
+   "mail": 2,
+   "warnNames": [
+    "rowanedu.com",
+    "rowan-mail.com",
+    "mailrowan.com",
+    "rowanpay.com"
+   ]
+  },
+  {
+   "name": "Rutgers University-New Brunswick",
+   "domain": "rutgers.edu",
+   "split": "dev",
+   "generated": 526,
+   "live": 35,
+   "warn": 6,
+   "watch": 11,
+   "noise": 14,
+   "own": 4,
+   "mail": 5,
+   "warnNames": [
+    "rutgers.education",
+    "rutgers.academy",
+    "rutgers-edu.com",
+    "rutgersedu.net",
+    "rutgershelpdesk.com",
+    "rutgerspay.com"
+   ]
+  },
+  {
+   "name": "Salt Lake Community College",
+   "domain": "slcc.edu",
+   "split": "dev",
+   "generated": 401,
+   "live": 81,
+   "warn": 3,
+   "watch": 9,
+   "noise": 69,
+   "own": 0,
+   "mail": 1,
+   "warnNames": [
+    "slcc.app",
+    "slcc.education",
+    "slccalumni.com"
+   ]
+  },
+  {
+   "name": "Southern New Hampshire University",
+   "domain": "snhu.edu",
+   "split": "dev",
+   "generated": 409,
+   "live": 68,
+   "warn": 2,
+   "watch": 7,
+   "noise": 59,
+   "own": 0,
+   "mail": 0,
+   "warnNames": [
+    "snhuedu.com",
+    "snhulogin.com"
+   ]
+  },
+  {
+   "name": "St Petersburg College",
+   "domain": "spcollege.edu",
+   "split": "dev",
+   "generated": 578,
+   "live": 23,
+   "warn": 2,
+   "watch": 8,
+   "noise": 13,
+   "own": 0,
+   "mail": 1,
+   "warnNames": [
+    "spcollegealumni.com",
+    "sapcollege.com"
+   ]
+  },
+  {
+   "name": "Southwestern College",
+   "domain": "swccd.edu",
+   "split": "dev",
+   "generated": 437,
+   "live": 29,
+   "warn": 1,
+   "watch": 3,
+   "noise": 25,
+   "own": 0,
+   "mail": 0,
+   "warnNames": [
+    "swccd.org"
+   ]
+  },
+  {
+   "name": "Ashford University",
+   "domain": "uagc.edu",
+   "split": "dev",
+   "generated": 416,
+   "live": 57,
+   "warn": 2,
+   "watch": 0,
+   "noise": 55,
+   "own": 0,
+   "mail": 1,
+   "warnNames": [
+    "uagc.online",
+    "uagc.education"
+   ]
+  },
+  {
+   "name": "University of California-Davis",
+   "domain": "ucdavis.edu",
+   "split": "dev",
+   "generated": 524,
+   "live": 28,
+   "warn": 5,
+   "watch": 10,
+   "noise": 12,
+   "own": 1,
+   "mail": 4,
+   "warnNames": [
+    "ucdavis.education",
+    "ucdavis.college",
+    "ucdavisedu.us",
+    "ucdavis-edu.us",
+    "ucdavls.com"
+   ]
+  },
+  {
+   "name": "University of Colorado Denver/Anschutz Medical Campus",
+   "domain": "ucdenver.edu",
+   "split": "dev",
+   "generated": 545,
+   "live": 17,
+   "warn": 0,
+   "watch": 6,
+   "noise": 10,
+   "own": 1,
+   "mail": 0,
+   "warnNames": []
+  },
+  {
+   "name": "University of California-Los Angeles",
+   "domain": "ucla.edu",
+   "split": "dev",
+   "generated": 408,
+   "live": 82,
+   "warn": 4,
+   "watch": 15,
+   "noise": 58,
+   "own": 5,
+   "mail": 2,
+   "warnNames": [
+    "ucla.site",
+    "ucla.academy",
+    "ucla-edu.com",
+    "uc1a.com"
+   ]
+  },
+  {
+   "name": "University of Connecticut",
+   "domain": "uconn.edu",
+   "split": "dev",
+   "generated": 432,
+   "live": 44,
+   "warn": 3,
+   "watch": 2,
+   "noise": 38,
+   "own": 1,
+   "mail": 2,
+   "warnNames": [
+    "myuconn.com",
+    "uconnpay.com",
+    "uc0nn.com"
+   ]
+  },
+  {
+   "name": "University of California-San Diego",
+   "domain": "ucsd.edu",
+   "split": "dev",
+   "generated": 416,
+   "live": 76,
+   "warn": 4,
+   "watch": 8,
+   "noise": 64,
+   "own": 0,
+   "mail": 3,
+   "warnNames": [
+    "ucsd.site",
+    "ucsd-edu.com",
+    "ucsdedu.org",
+    "ucsdmail.com"
+   ]
+  },
+  {
+   "name": "University of Florida",
+   "domain": "ufl.edu",
+   "split": "dev",
+   "generated": 372,
+   "live": 75,
+   "warn": 7,
+   "watch": 7,
+   "noise": 58,
+   "own": 3,
+   "mail": 5,
+   "warnNames": [
+    "ufledu.com",
+    "ufl-edu.com",
+    "ufl-edu.net",
+    "ufledu.org",
+    "uflmail.com",
+    "mailufl.com",
+    "myufl.com"
+   ]
+  },
+  {
+   "name": "University of Illinois Chicago",
+   "domain": "uic.edu",
+   "split": "dev",
+   "generated": 376,
+   "live": 91,
+   "warn": 8,
+   "watch": 14,
+   "noise": 69,
+   "own": 0,
+   "mail": 5,
+   "warnNames": [
+    "uic.education",
+    "uic.university",
+    "uic-edu.com",
+    "uic-edu.org",
+    "uicmail.com",
+    "myuic.com",
+    "ituic.com",
+    "hruic.com"
+   ]
+  },
+  {
+   "name": "University of Iowa",
+   "domain": "uiowa.edu",
+   "split": "dev",
+   "generated": 445,
+   "live": 31,
+   "warn": 2,
+   "watch": 3,
+   "noise": 23,
+   "own": 3,
+   "mail": 0,
+   "warnNames": [
+    "uiowaedu.com",
+    "uiowaedu.org"
+   ]
+  },
+  {
+   "name": "University of Maryland-College Park",
+   "domain": "umd.edu",
+   "split": "dev",
+   "generated": 372,
+   "live": 78,
+   "warn": 5,
+   "watch": 11,
+   "noise": 60,
+   "own": 2,
+   "mail": 2,
+   "warnNames": [
+    "umd.education",
+    "umd-edu.net",
+    "umd-portal.com",
+    "umdmail.com",
+    "umdstudents.com"
+   ]
+  },
+  {
+   "name": "University of Maryland Global Campus",
+   "domain": "umgc.edu",
+   "split": "dev",
+   "generated": 411,
+   "live": 58,
+   "warn": 4,
+   "watch": 2,
+   "noise": 52,
+   "own": 0,
+   "mail": 1,
+   "warnNames": [
+    "umgc.net",
+    "umgc.xyz",
+    "umgc-edu.org",
+    "myumgc.com"
+   ]
+  },
+  {
+   "name": "University of Michigan-Ann Arbor",
+   "domain": "umich.edu",
+   "split": "dev",
+   "generated": 446,
+   "live": 49,
+   "warn": 5,
+   "watch": 7,
+   "noise": 36,
+   "own": 1,
+   "mail": 1,
+   "warnNames": [
+    "umich.xyz",
+    "umich-edu.com",
+    "myumich.com",
+    "umichstudent.com",
+    "umichalumni.com"
+   ]
+  },
+  {
+   "name": "University of Minnesota-Twin Cities",
+   "domain": "umn.edu",
+   "split": "dev",
+   "generated": 362,
+   "live": 70,
+   "warn": 5,
+   "watch": 8,
+   "noise": 56,
+   "own": 1,
+   "mail": 3,
+   "warnNames": [
+    "umn.app",
+    "umn.academy",
+    "umnedu.com",
+    "hrumn.com",
+    "umnalumni.com"
+   ]
+  },
+  {
+   "name": "University of North Carolina at Chapel Hill",
+   "domain": "unc.edu",
+   "split": "dev",
+   "generated": 369,
+   "live": 88,
+   "warn": 8,
+   "watch": 12,
+   "noise": 68,
+   "own": 0,
+   "mail": 7,
+   "warnNames": [
+    "uncedu.com",
+    "unc-edu.com",
+    "unc-edu.net",
+    "uncedu.org",
+    "unc-edu.org",
+    "uncmail.com",
+    "itunc.com",
+    "unc-it.net"
+   ]
+  },
+  {
+   "name": "University of Nebraska-Lincoln",
+   "domain": "unl.edu",
+   "split": "dev",
+   "generated": 366,
+   "live": 76,
+   "warn": 3,
+   "watch": 12,
+   "noise": 60,
+   "own": 1,
+   "mail": 2,
+   "warnNames": [
+    "unl.education",
+    "unledu.net",
+    "unlpay.com"
+   ]
+  },
+  {
+   "name": "University of Nevada-Reno",
+   "domain": "unr.edu",
+   "split": "dev",
+   "generated": 370,
+   "live": 76,
+   "warn": 5,
+   "watch": 7,
+   "noise": 64,
+   "own": 0,
+   "mail": 2,
+   "warnNames": [
+    "unredu.com",
+    "mailunr.com",
+    "myunr.com",
+    "unrit.com",
+    "unrhr.com"
+   ]
+  },
+  {
+   "name": "University of North Texas",
+   "domain": "unt.edu",
+   "split": "dev",
+   "generated": 368,
+   "live": 79,
+   "warn": 4,
+   "watch": 14,
+   "noise": 61,
+   "own": 0,
+   "mail": 3,
+   "warnNames": [
+    "untedu.com",
+    "untedu.net",
+    "untlogin.com",
+    "untpayroll.com"
+   ]
+  },
+  {
+   "name": "University of the People",
+   "domain": "uopeople.edu",
+   "split": "dev",
+   "generated": 536,
+   "live": 19,
+   "warn": 2,
+   "watch": 5,
+   "noise": 12,
+   "own": 0,
+   "mail": 0,
+   "warnNames": [
+    "uopeople.app",
+    "uopeople.xyz"
+   ]
+  },
+  {
+   "name": "University of Pennsylvania",
+   "domain": "upenn.edu",
+   "split": "dev",
+   "generated": 422,
+   "live": 37,
+   "warn": 4,
+   "watch": 6,
+   "noise": 24,
+   "own": 3,
+   "mail": 2,
+   "warnNames": [
+    "upenn.education",
+    "upenn-edu.org",
+    "myupenn.com",
+    "upennjobs.com"
+   ]
+  },
+  {
+   "name": "Utah State University",
+   "domain": "usu.edu",
+   "split": "dev",
+   "generated": 385,
+   "live": 105,
+   "warn": 4,
+   "watch": 14,
+   "noise": 87,
+   "own": 0,
+   "mail": 3,
+   "warnNames": [
+    "usu.education",
+    "usu.university",
+    "usu-edu.net",
+    "usu-hr.com"
+   ]
+  },
+  {
+   "name": "University of Utah",
+   "domain": "utah.edu",
+   "split": "dev",
+   "generated": 411,
+   "live": 113,
+   "warn": 12,
+   "watch": 32,
+   "noise": 69,
+   "own": 0,
+   "mail": 8,
+   "warnNames": [
+    "utah.education",
+    "utah.university",
+    "utahedu.info",
+    "utahcanvas.com",
+    "utah-it.com",
+    "it-utah.com",
+    "utahhelpdesk.com",
+    "helpdeskutah.com",
+    "supportutah.com",
+    "utahverify.com",
+    "secure-utah.com",
+    "duoutah.com"
+   ]
+  },
+  {
+   "name": "The University of Texas at El Paso",
+   "domain": "utep.edu",
+   "split": "dev",
+   "generated": 402,
+   "live": 59,
+   "warn": 2,
+   "watch": 3,
+   "noise": 54,
+   "own": 0,
+   "mail": 2,
+   "warnNames": [
+    "utep.site",
+    "utepstudents.com"
+   ]
+  },
+  {
+   "name": "The University of Texas at Austin",
+   "domain": "utexas.edu",
+   "split": "dev",
+   "generated": 482,
+   "live": 38,
+   "warn": 5,
+   "watch": 3,
+   "noise": 25,
+   "own": 5,
+   "mail": 5,
+   "warnNames": [
+    "utexasedu.com",
+    "utexas-edu.com",
+    "utexasedu.org",
+    "myutexas.com",
+    "utexasalumni.com"
+   ]
+  },
+  {
+   "name": "The University of Texas Rio Grande Valley",
+   "domain": "utrgv.edu",
+   "split": "dev",
+   "generated": 446,
+   "live": 28,
+   "warn": 0,
+   "watch": 8,
+   "noise": 20,
+   "own": 0,
+   "mail": 0,
+   "warnNames": []
+  },
+  {
+   "name": "Virginia Commonwealth University",
+   "domain": "vcu.edu",
+   "split": "dev",
+   "generated": 371,
+   "live": 80,
+   "warn": 3,
+   "watch": 11,
+   "noise": 66,
+   "own": 0,
+   "mail": 1,
+   "warnNames": [
+    "vcu-edu.com",
+    "vcuhelp.com",
+    "vcuhr.com"
+   ]
+  },
+  {
+   "name": "University of Virginia-Main Campus",
+   "domain": "virginia.edu",
+   "split": "dev",
+   "generated": 558,
+   "live": 71,
+   "warn": 9,
+   "watch": 35,
+   "noise": 27,
+   "own": 0,
+   "mail": 3,
+   "warnNames": [
+    "virginia.app",
+    "virginia-it.com",
+    "helpvirginia.com",
+    "virginiasecure.com",
+    "jobsvirginia.com",
+    "virginia-jobs.org",
+    "virginiaokta.com",
+    "virdginia.com",
+    "virgini-a.com"
+   ]
+  },
+  {
+   "name": "Wake Technical Community College",
+   "domain": "waketech.edu",
+   "split": "dev",
+   "generated": 542,
+   "live": 27,
+   "warn": 7,
+   "watch": 13,
+   "noise": 7,
+   "own": 0,
+   "mail": 2,
+   "warnNames": [
+    "waketech.org",
+    "vaketech.com",
+    "wuketech.com",
+    "wakertech.com",
+    "wakestech.com",
+    "wakedtech.com",
+    "wakitech.com"
+   ]
+  },
+  {
+   "name": "University of Washington-Seattle Campus",
+   "domain": "washington.edu",
+   "split": "dev",
+   "generated": 620,
+   "live": 72,
+   "warn": 21,
+   "watch": 37,
+   "noise": 14,
+   "own": 0,
+   "mail": 9,
+   "warnNames": [
+    "washington.academy",
+    "washingtonedu.com",
+    "edu-washington.com",
+    "washington-mail.com",
+    "washingtoncanvas.com",
+    "my-washington.com",
+    "itwashington.com",
+    "helpwashington.com",
+    "washingtonsecure.com",
+    "securewashington.com",
+    "washingtonaccount.com",
+    "wshington.com",
+    "wishington.com",
+    "wazhington.com",
+    "washiongton.com",
+    "washignton.com",
+    "washing-ton.com",
+    "washingtn.com",
+    "washingtin.com",
+    "wash1ngton.com",
+    "washingt0n.com"
+   ]
+  },
+  {
+   "name": "Wayne State University",
+   "domain": "wayne.edu",
+   "split": "dev",
+   "generated": 431,
+   "live": 78,
+   "warn": 13,
+   "watch": 14,
+   "noise": 50,
+   "own": 1,
+   "mail": 8,
+   "warnNames": [
+    "wayne.education",
+    "wayneedu.com",
+    "eduwayne.com",
+    "wayne-edu.co",
+    "my-wayne.com",
+    "wayneit.com",
+    "waynesupport.com",
+    "hrwayne.com",
+    "waynesecure.com",
+    "waynestudents.com",
+    "waynecareers.com",
+    "waynejobs.com",
+    "waynescholarship.com"
+   ]
+  },
+  {
+   "name": "Weber State University",
+   "domain": "weber.edu",
+   "split": "dev",
+   "generated": 436,
+   "live": 104,
+   "warn": 12,
+   "watch": 17,
+   "noise": 72,
+   "own": 3,
+   "mail": 8,
+   "warnNames": [
+    "weber.online",
+    "weber.university",
+    "weberedu.com",
+    "weber-portal.com",
+    "weberportal.com",
+    "weber-mail.com",
+    "mail-weber.com",
+    "weber-it.com",
+    "weber-it.net",
+    "weber-it.org",
+    "weberlibrary.com",
+    "jobsweber.com"
+   ]
+  },
+  {
+   "name": "University of Wisconsin-Madison",
+   "domain": "wisc.edu",
+   "split": "dev",
+   "generated": 413,
+   "live": 78,
+   "warn": 4,
+   "watch": 12,
+   "noise": 61,
+   "own": 1,
+   "mail": 2,
+   "warnNames": [
+    "wisc.college",
+    "wiscedu.net",
+    "wiscedu.org",
+    "w1sc.com"
+   ]
+  },
+  {
+   "name": "West Virginia University",
+   "domain": "wvu.edu",
+   "split": "dev",
+   "generated": 372,
+   "live": 80,
+   "warn": 5,
+   "watch": 10,
+   "noise": 64,
+   "own": 1,
+   "mail": 4,
+   "warnNames": [
+    "wvu.college",
+    "wvu-edu.net",
+    "wvu-edu.us",
+    "wvumail.com",
+    "mail-wvu.com"
+   ]
+  }
+ ]
+}

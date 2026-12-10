@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lookalike Lens — fake versions of your school's web address, live right now</title>
+<meta name="description" content="Type your school's domain. Lookalike Lens checks hundreds of look-alike addresses in live DNS, tells you which ones can send email, and teaches you to read a link right-to-left.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-in">
+    <div class="brand"><span class="mark" aria-hidden="true">◐</span> Lookalike Lens</div>
+    <nav aria-label="Sections">
+      <a href="#scan">Scan</a><a href="#link">Check a link</a><a href="#quiz">Spot the fake</a><a href="#census">209-school census</a><a href="#how">How it works</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero wrap" id="scan" aria-labelledby="h-scan">
+  <h1 id="h-scan">Someone may already own a copy of your school's address.</h1>
+  <p class="lede">Type your school's domain. Lookalike Lens builds every common fake of it, asks live DNS which ones exist right now, and sorts them by how worried you should be. Nothing leaves your browser except DNS questions.</p>
+  <form id="scan-form" class="scan-form" autocomplete="off">
+    <label for="domain">School domain</label>
+    <div class="row">
+      <input id="domain" name="domain" list="schools" placeholder="fiu.edu" spellcheck="false" autocapitalize="off" required>
+      <button type="submit" id="go">Scan</button>
+    </div>
+    <datalist id="schools"></datalist>
+    <p class="chips" aria-label="Examples">Try: <button type="button" class="chip" data-d="fiu.edu">fiu.edu</button><button type="button" class="chip" data-d="ucf.edu">ucf.edu</button><button type="button" class="chip" data-d="asu.edu">asu.edu</button><button type="button" class="chip" data-d="umich.edu">umich.edu</button></p>
+  </form>
+
+  <div id="progress" class="progress" hidden>
+    <div class="bar"><span id="bar-fill"></span></div>
+    <p id="progress-text" aria-live="polite"></p>
+  </div>
+
+  <div id="summary" class="summary" hidden></div>
+  <div id="results" class="results"></div>
+  <div id="report-box" class="report" hidden>
+    <h3>Tell your school's IT security team</h3>
+    <p>Copy this and send it to your school's IT help desk or security office yourself. Addresses are "defanged" (<code>[.]</code>) so nobody clicks them by accident.</p>
+    <textarea id="report" rows="9" readonly aria-label="Report text"></textarea>
+    <button type="button" id="copy-report">Copy report</button> <span id="copied" role="status"></span>
+  </div>
+</section>
+
+<section class="wrap band" id="link" aria-labelledby="h-link">
+  <h2 id="h-link">Check a link before you log in</h2>
+  <p>Phishing links put your school's name at the <em>front</em>. The owner is always at the <em>end</em>. Paste a link from an email or text and read it right-to-left.</p>
+  <form id="link-form" class="scan-form">
+    <label for="link-in">Link</label>
+    <div class="row"><input id="link-in" placeholder="https://fiu.edu.account-verify.com/login" spellcheck="false" autocapitalize="off"><button type="submit">Who owns it?</button></div>
+  </form>
+  <div id="link-out" class="link-out" aria-live="polite"></div>
+</section>
+
+<section class="wrap band" id="quiz" aria-labelledby="h-quiz">
+  <h2 id="h-quiz">Spot the fake</h2>
+  <p>Built from look-alikes that are <strong>live in DNS right now</strong> — not made-up examples. Scan a school first, or play with FIU's results.</p>
+  <div id="quiz-box" class="quiz"></div>
+</section>
+
+<section class="wrap band" id="census" aria-labelledby="h-census">
+  <h2 id="h-census">209 large U.S. universities, scanned</h2>
+  <p id="census-lede">Loading census…</p>
+  <div class="grid2">
+    <figure><figcaption>Which tricks are live most often (share of generated names that exist)</figcaption><div id="chart-kinds"></div></figure>
+    <figure><figcaption>Schools by number of "warn first" look-alikes</figcaption><div id="chart-hist"></div></figure>
+  </div>
+  <details class="table-wrap"><summary>All 209 schools</summary>
+    <input id="census-filter" placeholder="Filter by name or domain" aria-label="Filter schools">
+    <table id="census-table"><thead><tr><th>School</th><th>Domain</th><th>Live look-alikes</th><th>Warn first</th><th>Can email</th><th>School's own</th></tr></thead><tbody></tbody></table>
+  </details>
+</section>
+
+<section class="wrap band" id="how" aria-labelledby="h-how">
+  <h2 id="h-how">How it works</h2>
+  <ol class="how">
+    <li><strong>Generate.</strong> About 370–560 names per school: the same name under other endings (<code>.com</code>, <code>.education</code>…), <code>edu</code> glued into the name (<code>fiu-edu.com</code>), service words (<code>fiuverify.com</code>), keyboard typos, look-alike letters, and Cyrillic letters (punycode).</li>
+    <li><strong>Ask live DNS.</strong> Each name goes to Cloudflare's and Google's public DNS-over-HTTPS resolvers. "Exists" means the name is registered and delegated today.</li>
+    <li><strong>Read the records.</strong> Mail servers (MX), name servers (NS), web address (A) and email policy (SPF) are compared with the real school's records: same mail server or name servers under the school's own domain means it is the school's own copy.</li>
+    <li><strong>Sort for a student.</strong> "Warn first" = the name clearly points at your school <em>and</em> a website or email server is running. Short acronyms like FIU collide with many unrelated businesses, and every <code>.edu</code> belongs to an accredited college, so those go to "probably someone else".</li>
+  </ol>
+  <p class="limits"><strong>Limits.</strong> DNS shows what is set up, not intent: a live look-alike can be an honest business. We never open the look-alike sites from your browser. Results change daily. See the repository's RESULTS.md for the measured accuracy and known failures.</p>
+</section>
+</main>
+
+<footer class="wrap foot">
+  <p>Built for 305 CodeFest — December 2026 (Technical Competition). Open source, MIT licence. DNS: Cloudflare &amp; Google public resolvers · registration dates: rdap.org · school list: NCES IPEDS 2024.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
