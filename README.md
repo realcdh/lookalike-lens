@@ -9,9 +9,9 @@ Theme alignment: **Cybersecurity** (finds phishing-ready look-alike domains) · 
 |---|---|
 | Live app | https://realcdh.github.io/lookalike-lens/ |
 | Repository (fork of the 305 CodeFest starter project) | https://github.com/realcdh/lookalike-lens |
-| 10-minute feature demo (MP4) | {VIDEO_10} |
-| 5-minute backup demo (MP4) | {VIDEO_5} |
-| Slides (Google Slides) · exported deck | {SLIDES_URL} · [`presentation/lookalike_lens_slides.pptx`](presentation/lookalike_lens_slides.pptx) · [`presentation/lookalike_lens_slides.pdf`](presentation/lookalike_lens_slides.pdf) |
+| 10-minute feature demo (MP4) | (YouTube link added after upload) |
+| 5-minute backup demo (MP4) | (YouTube link added after upload) |
+| Slides (Google Slides) · exported deck | (Google Slides link added after upload) · [`presentation/lookalike_lens_slides.pptx`](presentation/lookalike_lens_slides.pptx) · [`presentation/lookalike_lens_slides.pdf`](presentation/lookalike_lens_slides.pdf) |
 | Measured results | [`results/RESULTS.md`](results/RESULTS.md) |
 
 ![Scan of fiu.edu](presentation/screenshot_1.png)
