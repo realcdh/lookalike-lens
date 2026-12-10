@@ -161,7 +161,7 @@ function bars(el, rows, fmt) {
 }
 function renderCensus(c) {
   const h = c.headline;
-  $('#census-lede').innerHTML = `Scanned ${esc(c.scannedOn)} with rules v${esc(c.rulesVersion)}: <strong>${h.schools}</strong> schools with 20,000+ students (NCES IPEDS 2024), <strong>${h.generated.toLocaleString()}</strong> look-alike names checked. <strong>${h.live.toLocaleString()}</strong> exist. <strong>${h.schoolsWithWarn}</strong> schools have at least one "warn first" look-alike (<strong>${h.warn.toLocaleString()}</strong> in total, ${h.warnMail.toLocaleString()} of them able to receive email). Only <strong>${h.schoolsWithOwn}</strong> schools own any defensive copy.`;
+  $('#census-lede').innerHTML = `Scanned ${esc(c.scannedOn)} with rules v${esc(c.rulesVersion)}: <strong>${h.schools}</strong> schools with 20,000+ students (NCES IPEDS 2024), <strong>${h.generated.toLocaleString()}</strong> look-alike names checked. <strong>${h.live.toLocaleString()}</strong> exist. <strong>${h.schoolsWithWarn}</strong> schools have at least one "warn first" look-alike (<strong>${h.warn.toLocaleString()}</strong> in total, ${h.warnMail.toLocaleString()} of them able to receive email). <strong>${h.schoolsWithOwn}</strong> schools own at least one defensive copy of their own name.`;
   bars($('#chart-kinds'), c.kinds.map(k => ({ k: k.label, v: k.liveShare, n: k.live })), r => `${(100 * r.v).toFixed(1)}% (${r.n.toLocaleString()})`);
   bars($('#chart-hist'), c.hist.map(b => ({ k: b.bin, v: b.schools })), r => `${r.v}`);
   const tb = $('#census-table tbody');
@@ -172,7 +172,7 @@ function renderCensus(c) {
 
 // ---------- measured accuracy ----------
 fetch('data/eval_summary.json').then(r => r.json()).then(e => {
-  const rows = e.rows.map(r => `<tr><td>${esc(r.method)}</td><td>${r.flaggedPerSchool.toFixed(1)}</td><td>${(100 * r.precision).toFixed(0)}%</td><td>${(100 * r.recall).toFixed(0)}%</td></tr>`).join('');
+  const rows = e.rows.map(r => `<tr><td>${esc(r.method)}</td><td>${r.flaggedPerSchool.toFixed(1)}</td><td>${(100 * r.precision).toFixed(1)}%</td><td>${(100 * r.recall).toFixed(0)}%</td></tr>`).join('');
   $('#acc-table').innerHTML = `<table><thead><tr><th>Method</th><th>Warnings per school</th><th>Precision</th><th>Recall</th></tr></thead><tbody>${rows}</tbody></table>
     <p class="limits">${esc(e.note)}</p>`;
   if (e.freezeCommit) $('#freeze-commit').textContent = e.freezeCommit;

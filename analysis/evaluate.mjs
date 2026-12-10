@@ -45,6 +45,6 @@ fs.writeFileSync(path.join(here, '../results/heldout_eval.json'), JSON.stringify
 fs.writeFileSync(path.join(here, '../docs/data/eval_summary.json'), JSON.stringify({
   freezeCommit: out.freezeCommit,
   rows: out.primary.rows.map(r => ({ method: r.method, flaggedPerSchool: r.flaggedEst / nSchools, precision: r.precision, recall: r.recall })),
-  note: `Positive = a look-alike whose page is aimed at the school or its students (blind label SUSPECT). ${S.sample.length} labelled names from ${nSchools} held-out schools, stratified (${n.warn} from "warn first", ${n.other} from the rest) and re-weighted to the ${N.warn + N.other} live look-alikes. Names with no web page count as not suspect, which lowers every method's precision equally.`,
+  note: `Positive = a look-alike whose page is aimed at the school or its students (blind label SUSPECT). ${S.sample.length} labelled names from ${nSchools} held-out schools, stratified (${n.warn} from "warn first", ${n.other} from the rest) and re-weighted to the ${N.warn + N.other} live look-alikes. Only 5 SUSPECT pages turned up, so recall is uncertain (95% interval 57–100%). 55% of live look-alikes are parked or for sale; DNS alone cannot tell most of them from a live site.`,
 }));
 console.log(JSON.stringify(out, null, 1));

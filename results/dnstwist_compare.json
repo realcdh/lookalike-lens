@@ -1,0 +1,13 @@
+{
+ "oursLive": 6939,
+ "dtLive": 741,
+ "dtLiveNotOurs": 111,
+ "dtLiveEdu": 646,
+ "oursWarn": 665,
+ "oursWarnInDt": 44,
+ "dtNames": 22713,
+ "oursNames": 50955,
+ "schools": 108,
+ "dtLiveEduShare": 0.872,
+ "oursWarnFoundByDtShare": 0.066
+}
