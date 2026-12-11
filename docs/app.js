@@ -165,9 +165,12 @@ function renderCensus(c) {
   bars($('#chart-kinds'), c.kinds.map(k => ({ k: k.label, v: k.liveShare, n: k.live })), r => `${(100 * r.v).toFixed(1)}% (${r.n.toLocaleString()})`);
   bars($('#chart-hist'), c.hist.map(b => ({ k: b.bin, v: b.schools })), r => `${r.v}`);
   const tb = $('#census-table tbody');
-  const draw = f => { tb.innerHTML = c.schools.filter(s => !f || (s.name + s.domain).toLowerCase().includes(f)).map(s => `<tr><td>${esc(s.name)}</td><td><code>${esc(s.domain)}</code></td><td>${s.live}</td><td>${s.warn}</td><td>${s.mail}</td><td>${s.own}</td></tr>`).join(''); };
+  const order = { warn: (a, b) => b.warn - a.warn || b.live - a.live, live: (a, b) => b.live - a.live || b.warn - a.warn, name: (a, b) => a.name.localeCompare(b.name) };
+  const draw = f => { const key = $('#census-sort').value; tb.innerHTML = c.schools.filter(s => !f || (s.name + s.domain).toLowerCase().includes(f)).sort(order[key] || order.warn).map(s => `<tr><td>${esc(s.name)}</td><td><code>${esc(s.domain)}</code></td><td>${s.live}</td><td>${s.warn}</td><td>${s.mail}</td><td>${s.own}</td></tr>`).join(''); };
   draw('');
-  $('#census-filter').addEventListener('input', e => draw(e.target.value.trim().toLowerCase()));
+  const redraw = () => draw($('#census-filter').value.trim().toLowerCase());
+  $('#census-filter').addEventListener('input', redraw);
+  $('#census-sort').addEventListener('change', redraw);
 }
 
 // ---------- measured accuracy ----------

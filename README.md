@@ -33,7 +33,7 @@ running, five of them with their own mail server; one (`fiuverify.com`) was regi
 2. **Check a link.** Paste a link; it is split into "who owns it" (green) and "words the owner picked" (grey). Punycode (`xn--`) is flagged.
 3. **Spot the fake.** A five-question quiz whose wrong answers are look-alikes that exist today.
 4. **Tell IT.** A ready-to-send report for the school's security team with defanged addresses (`fiu-edu[.]com`). The app sends nothing.
-5. **Census.** Charts and a searchable table for 209 large U.S. colleges and universities.
+5. **Census.** Charts and a searchable, sortable table for 209 large U.S. colleges and universities (longest "warn first" lists first).
 
 ## How it works
 
@@ -113,7 +113,7 @@ JavaScript (ES modules, Node 24 for analysis), HTML/CSS, Python 3 (IPEDS parsing
 
 DNS shows what is set up, not intent: a live look-alike can be an honest business. Parked/for-sale pages on ordinary hosting look like
 live sites. `.co`, `.io`, `.me` and `.us` have no RDAP server in the IANA bootstrap, so no registration date. Results change daily; the census is a snapshot from
-2026-12-10. Only 3 aimed pages turned up in the evaluation, so recall is not pinned down. Not yet tested with students or with a screen reader.
+2026-12-10. All 11 aimed pages in the evaluation were in "warn first", but 0 of the 450 sampled names outside it still allows up to 0.66% of those names (about 42) to be missed, so recall is only known to be at least about 21%. The labellers were language models. Not yet tested with students or with a screen reader.
 
 ## Licence
 

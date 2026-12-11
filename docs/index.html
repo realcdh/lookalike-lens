@@ -71,7 +71,8 @@
     <figure><figcaption>Schools by number of "warn first" look-alikes</figcaption><div id="chart-hist"></div></figure>
   </div>
   <details class="table-wrap"><summary>All 209 schools</summary>
-    <input id="census-filter" placeholder="Filter by name or domain" aria-label="Filter schools">
+    <div class="census-tools"><input id="census-filter" placeholder="Filter by name or domain" aria-label="Filter schools">
+    <label for="census-sort">Sort by <select id="census-sort"><option value="warn">most "warn first"</option><option value="live">most live look-alikes</option><option value="name">school name</option></select></label></div>
     <table id="census-table"><thead><tr><th>School</th><th>Domain</th><th>Live look-alikes</th><th>Warn first</th><th>Can email</th><th>School's own</th></tr></thead><tbody></tbody></table>
   </details>
 </section>

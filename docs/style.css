@@ -59,7 +59,9 @@ textarea { width: 100%; font: 14px/1.45 var(--mono); padding: 10px; border: 1px 
 .bv { color: var(--muted); font-variant-numeric: tabular-nums; }
 .table-wrap { margin-top: 18px; } .table-wrap summary { cursor: pointer; font-weight: 600; }
 table { border-collapse: collapse; width: 100%; font-size: 14px; margin-top: 8px; } th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); }
-#census-filter { margin-top: 10px; width: 100%; }
+.census-tools { display: flex; gap: 12px; align-items: center; margin-top: 10px; flex-wrap: wrap; }
+#census-filter { flex: 1 1 260px; }
+.census-tools label { white-space: nowrap; }
 .how li { margin-bottom: 8px; } .limits { color: var(--muted); }
 .foot { color: var(--muted); font-size: 14px; padding: 30px 20px 50px; }
 @media (max-width: 760px) { .cards { grid-template-columns: repeat(2, 1fr); } .grid2, .opts { grid-template-columns: 1fr; } nav a { margin-left: 10px; } .bar-row { grid-template-columns: 110px 1fr 90px; } }
