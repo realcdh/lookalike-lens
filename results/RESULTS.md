@@ -38,41 +38,56 @@ and web server as `fiu.edu`).
 **Protocol.** Schools were split by IPEDS UNITID parity (FIU forced into the dev half) → 101 dev / 108 held-out. Rules were tuned
 only by reading dev-half results. The freeze commit `16941d6` is the repository's first project commit: the dev-half tuning happened
 before it and is listed in § 4, not in git history. After it, `docs/engine.js` changed in one place only, the wording of the
-"Warn first" description (no rule). Then (`analysis/sample_and_fetch.mjs`, seed 20261210) we drew 150 live look-alikes from the 665
-the rules put in "warn first" and 150 from the other 6,274 live held-out look-alikes, shuffled them, and fetched each name's page once
-with `curl` from the analysis machine (never from the web app). Two labellers, Claude Sonnet (A) and Claude Opus (B), each instructed only
-by `eval/LABELING_GUIDE.md`, labelled the evidence separately. They saw the school, the look-alike name and the page, never our verdicts,
-DNS records or dates. They agreed on 293 of 300 (Cohen's κ = 0.963); the 7 disagreements (none on a positive label) take B's label
-(`eval/heldout_labels.json`). Estimates are re-weighted to the 6,939 live held-out look-alikes (`analysis/evaluate.mjs`).
+"Warn first" description (no rule). The 108 held-out schools have 6,939 live look-alikes: 665 the rules put in "warn first" and
+6,274 others. With `analysis/sample_and_fetch.mjs` we labelled **all 665 "warn first" names** and a random **450 of the others**
+(first draw: 150 + 150, seed 20261210; extension the same day: the remaining 515 warn names + 300 more others, seed 20261211),
+shuffled so an id says nothing about the stratum. Each name's page was fetched once with `curl` from the analysis machine (never from
+the web app), decoded by its declared charset. Two labellers, Claude Sonnet (A) and Claude Opus (B), each instructed only by
+`eval/LABELING_GUIDE.md`, labelled the evidence separately. They saw the school, the look-alike name and the page, never our verdicts,
+DNS records or dates. They agreed on 1,080 of 1,115 (Cohen's κ = 0.952); the 35 disagreements (none on a positive label) take B's
+label (`eval/heldout_labels.json`). Email addresses that appeared in fetched page text are shown as `[email]` in the published
+evidence and label files; the labellers saw the pages before this step, and no label or number depends on them. The "other" stratum is re-weighted to its 6,274 names (`analysis/evaluate.mjs`); "warn first" is a
+full count.
 
 **Re-run (v2).** The first labelling (v1, `eval/heldout_labels_v1.json`) read pages decoded as Latin-1, which garbled non-Latin pages,
 and had one positive label. v2 re-fetched the same 300 names with each page decoded by its declared charset and split the positive
 label into IMPERSONATES and TARGETS_STUDENTS. Only v2 numbers are reported below.
 
-**What live look-alikes are** (weighted): parked or for sale 52.1% · unrelated owner 21.6% · no web answer 19.5% ·
-unreadable 4.7% · the school's own 1.9% · aimed at the school or its students 0.19% (about 1 in 520).
+**What live look-alikes are** (weighted): parked or for sale 51.3% · unrelated owner 19.3% · no web answer 19.0% ·
+unreadable 8.7% · the school's own 1.5% · aimed at the school or its students 0.16% (about 1 in 625).
 
-**Pages aimed at the school or its students** (IMPERSONATES or TARGETS_STUDENTS) — 3 in the sample:
+**Pages aimed at the school or its students** (IMPERSONATES or TARGETS_STUDENTS) — 11, all in "warn first":
 
 | Name (held-out school) | Label | What the page is |
 |---|---|---|
+| `ucsbcanvas.com` (UC Santa Barbara) | IMPERSONATES | "UCSB Canvas … Log In" page using the university's name |
+| `phoenix-student.com` (U. of Phoenix) | IMPERSONATES | "Secure Document Portal, Office of the Registrar" |
+| `iuedu.co` (Indiana) | IMPERSONATES | "IU Kelley: Admin Login" with the trustees' copyright line |
+| `utaedu.net` (UT Arlington) | IMPERSONATES | Presents itself as the university, "Apply Now" |
 | `psu-edu.com` (Penn State) | IMPERSONATES | Copies Penn State's navigation ("Login Portal", "Directory") above unrelated spam |
+| `keiseruniversity.education` (Keiser) | IMPERSONATES | Spanish-language "executive programs" claiming Keiser's endorsement |
 | `berkeleyadmissions.com` (UC Berkeley) | TARGETS_STUDENTS | Admissions consulting, "not affiliated with" the university |
-| `capellastudent.com` (Capella) | TARGETS_STUDENTS | Reviews site, "Independent. Not Capella University" |
+| `capellastudent.com` (Capella) | TARGETS_STUDENTS | "Independent. Not Capella University" |
+| `chamberlainstudent.com` (Chamberlain) | TARGETS_STUDENTS | "Independent. We are not Chamberlain University" |
+| `gcustudent.com` (Grand Canyon) | TARGETS_STUDENTS | "Independent. Not Grand Canyon University" |
+| `wgustudent.com` (WGU) | TARGETS_STUDENTS | Student guide site, independent of WGU |
 
-| Method | Names flagged per school | Aimed pages kept (of 3 sampled) | Precision |
+| Method | Names flagged per school | Aimed pages kept (of 11) | Precision |
 |---|---|---|---|
-| Lookalike Lens "warn first" | 6.2 | 3 | 2.0% |
-| Lens "warn first" + "keep an eye on" | 21.6 | 3 | 0.6% |
-| Baseline A: every registered look-alike our generator finds | 64.3 | 3 | 0.2% |
-| Baseline B: every look-alike with a mail server | 28.5 | 2 | 0.3% |
+| Lookalike Lens "warn first" | 6.2 | 11 | 1.7% |
+| Lens "warn first" + "keep an eye on" | 22.2 | 11 | 0.5% |
+| Baseline A: every registered look-alike our generator finds | 64.3 | 11 | 0.16% |
+| Baseline B: every look-alike with a mail server | 30.3 | 9 | 0.27% |
 
-**Honest reading.** All three aimed pages were in "warn first", a list about 10× shorter than baseline A (the precision gain is the
-same fact). The 150 names sampled from outside "warn first" contained none, but 0 of 150 still allows up to 2.0% of those 6,274
-names (about 124) to be aimed pages (exact one-sided 95% bound), so recall is not pinned down: it could be as low as about 10%.
-Precision is low in absolute terms because most "warn first" names are parked (79 of the 150 sampled) — DNS cannot see a parking
-banner on ordinary hosting. None of the three is a live credential-phishing page; phishing pages tend to live for days, and a one-day
-snapshot is not built to catch them. What the list does is show the names that are set up to be used that way.
+Impersonation only (6 pages): "warn first" keeps 6 of 6, baseline B keeps 4 (`ucsbcanvas.com` and `psu-edu.com` have no mail server).
+
+**Honest reading.** All 11 aimed pages were in "warn first", a list about 10× shorter than baseline A. The 450 names sampled from
+outside it contained none; 0 of 450 still allows up to 0.66% of those 6,274 names (about 42) to be aimed pages (exact one-sided 95%
+bound), so recall is at least about 21% with 95% confidence and 100% in the sample. Precision is low in absolute terms because most
+"warn first" names are parked (340 of 665) — DNS cannot see a parking banner on ordinary hosting. Whether the six impersonating pages
+collect passwords was not tested (the fetch never submits anything); a one-day snapshot is not built to catch short-lived phishing.
+What the list does is put the names set up to be used that way in front of the student first. Both labellers are language models;
+no person re-labelled the pages.
 
 ## 3. Coverage against dnstwist
 

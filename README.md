@@ -56,15 +56,17 @@ opens a look-alike site.
 
 ## Results (held-out schools, rules frozen first)
 
-| Method | Names flagged per school | Pages aimed at a school kept (of 3 sampled) |
+| Method | Names flagged per school | Pages aimed at a school kept (of 11) |
 |---|---|---|
-| Lookalike Lens "warn first" | 6.2 | 3 |
-| Every registered look-alike (a plain list) | 64.3 | 3 |
-| Every look-alike with a mail server | 28.5 | 2 |
+| Lookalike Lens "warn first" | 6.2 | 11 |
+| Every registered look-alike (a plain list) | 64.3 | 11 |
+| Every look-alike with a mail server | 30.3 | 9 |
 
-300 live look-alikes from 108 held-out schools, labelled by two blind labellers (κ = 0.963). About half of live look-alikes are parked
-or for sale and only about 1 in 520 is a page aimed at the school or its students, so a plain list buries the few that matter. Three is
-a small number: the 150 sampled names outside "warn first" had none, which still allows up to 2% of them to be missed.
+Every one of the 665 "warn first" names and 450 random others from 108 held-out schools, labelled by two blind labellers (κ = 0.952).
+About half of live look-alikes are parked or for sale and only about 1 in 625 is a page aimed at the school or its students, so a plain
+list buries the few that matter. All 11 such pages, 6 of them impersonating the school (a "UCSB Canvas" login page, a "Secure Document
+Portal, Office of the Registrar" for Phoenix), were in "warn first". The 450 names outside it had none, which still allows up to 0.7%
+of them (about 42 names) to be missed.
 dnstwist, even given our endings and service words, finds 18% of the "warn first" names. Protocol, failures and what was dropped:
 [`results/RESULTS.md`](results/RESULTS.md).
 

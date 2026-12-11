@@ -85,7 +85,7 @@
     <li><strong>Sort for a student.</strong> "Warn first" = the name clearly points at your school <em>and</em> a website or email server is running. Short acronyms like FIU collide with many unrelated businesses, and every <code>.edu</code> belongs to an accredited college, so those go to "probably someone else".</li>
   </ol>
   <h3 id="h-acc">Is it right? Measured on schools the rules never saw</h3>
-  <p>Rules were tuned on half of the 209 schools and frozen (git commit <code id="freeze-commit">v1.0.0</code>). From the other half we drew live look-alikes, fetched each one's web page once from the analysis machine (never from this app), and had two labellers sort the pages. They saw the page, the school and the name, never our verdicts.</p>
+  <p>Rules were tuned on half of the 209 schools and frozen (git commit <code id="freeze-commit">v1.0.0</code>). From the other half we took every "warn first" name plus a random sample of the rest, fetched each one's web page once from the analysis machine (never from this app), and had two labellers sort the pages. They saw the page, the school and the name, never our verdicts.</p>
   <div id="acc-table" class="acc"></div>
   <p class="limits"><strong>Limits.</strong> DNS shows what is set up, not intent: a live look-alike can be an honest business. We never open the look-alike sites from your browser. Results change daily. See the repository's RESULTS.md for the measured accuracy and known failures.</p>
 </section>

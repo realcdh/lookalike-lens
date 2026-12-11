@@ -34,15 +34,15 @@ I didn't want to grade my own homework, so:
 
 1. I split the 209 schools in half by IPEDS ID and tuned rules on one half only.
 2. I froze those rules in git (`16941d6`) before looking at the other half.
-3. From the 108 held-out schools I drew 300 live look-alikes (150 "warn first", 150 others) and fetched each page once from the analysis machine. Two labellers sorted the pages separately. They saw the school, the name and the page, never my verdict, and agreed on 293 of 300 (κ = 0.963).
+3. From the 108 held-out schools I took every one of the 665 "warn first" names plus 450 random others, and fetched each page once from the analysis machine. Two labellers (Claude Sonnet and Claude Opus) sorted the 1,115 pages separately. They saw the school, the name and the page, never my verdict, and agreed on 1,080 (κ = 0.952).
 
-| Method | Names flagged per school | Pages aimed at a school kept (of 3 sampled) |
+| Method | Names flagged per school | Pages aimed at a school kept (of 11) |
 |---|---|---|
-| Lookalike Lens "warn first" | 6.2 | 3 |
-| Every registered look-alike | 64.3 | 3 |
-| Every look-alike with a mail server | 28.5 | 2 |
+| Lookalike Lens "warn first" | 6.2 | 11 |
+| Every registered look-alike | 64.3 | 11 |
+| Every look-alike with a mail server | 30.3 | 9 |
 
-Live look-alikes are mostly noise: about half are parked or for sale, a fifth belong to unrelated owners, and about 1 in 520 is a page aimed at the school or its students. The three in the sample were a page copying Penn State's navigation above spam, an admissions consultancy and a student reviews site, and all three were in "warn first", a list about 10× shorter than the plain one. Three is a small number. The 150 names outside "warn first" had none, which still allows up to 2% of them to be missed, and the repo says so. None was a live credential-phishing page; a one-day snapshot is not built to catch pages that live for days.
+Live look-alikes are mostly noise: about half are parked or for sale, a fifth belong to unrelated owners, and about 1 in 625 is a page aimed at the school or its students. There were 11 such pages and all 11 were in "warn first", a list about 10× shorter than the plain one. Six pretend to be the school: a "UCSB Canvas" login page at `ucsbcanvas.com`, a "Secure Document Portal, Office of the Registrar" at `phoenix-student.com`, an "IU Kelley: Admin Login" at `iuedu.co`, a copy of Penn State's navigation at `psu-edu.com`, and two more. Two of the six have no mail server, so "every look-alike with a mail server" misses them. The 450 names outside "warn first" had none, which still allows up to 0.7% of them (about 42 names) to be missed, and the repo says so. I never submitted anything to these pages, so whether they collect passwords is untested.
 
 **dnstwist**, the best-known open-source tool, finds 6.6% of my "warn first" names with its defaults and 18% when I give it my endings and service words. It pairs a word with `.edu` (`psuverify.edu`) or swaps the ending of the bare name (`psu.com`), but never both at once (`psuverify.com`).
 
@@ -57,8 +57,8 @@ One input box, four plain-English buckets, and a "why" line on every row. Every 
 ## Challenges
 
 - **Short school names collide with real words.** `uni.com`, `url.com` and `vnl.com` all showed up on the dev half, so I dropped look-alike letter pairs such as n/r and b/d and made typos of short names "weak".
-- **Parked pages look like live sites to DNS.** 79 of the 150 sampled "warn first" names were parked or for sale. I tried treating IPs shared by many schools' look-alikes as parking. It removed 32 parked pages but also one page labelled as aimed at a school, so I left it out.
-- **My first labelling run was wrong.** Pages were decoded as Latin-1, so a Chinese spam page copying Penn State came out as gibberish and was still labelled. I fixed the decoding, re-fetched the same 300 names and labelled them again with two labellers.
+- **Parked pages look like live sites to DNS.** 340 of the 665 "warn first" names on the held-out half were parked or for sale. I tried treating IPs shared by many schools' look-alikes as parking. It removed 32 parked pages but also one page labelled as aimed at a school, so I left it out.
+- **My first labelling run was wrong.** Pages were decoded as Latin-1, so a Chinese spam page copying Penn State came out as gibberish and was still labelled. I fixed the decoding, re-fetched the same 300 names, labelled them again with two labellers, and then labelled every remaining "warn first" name too, because three positives were too few to say anything.
 - `.co`, `.io`, `.me` and `.us` have no RDAP server in the IANA bootstrap, so they show no registration date.
 
 ## What I learned

@@ -6,124 +6,124 @@
   "other": 6274
  },
  "sampled": {
-  "warn": 150,
-  "other": 150
+  "warn": 665,
+  "other": 450
  },
  "heldoutSchools": 108,
- "kappa": 0.963,
- "disagreements": 7,
+ "kappa": 0.952,
+ "disagreements": 35,
  "labelCounts": {
-  "PARKED": 157,
-  "UNRELATED": 68,
-  "NOWEB": 52,
-  "UNREADABLE": 15,
-  "TARGETS_STUDENTS": 2,
-  "OWN": 5,
-  "IMPERSONATES": 1
+  "PARKED": 571,
+  "UNRELATED": 239,
+  "NOWEB": 195,
+  "UNREADABLE": 85,
+  "TARGETS_STUDENTS": 5,
+  "OWN": 14,
+  "IMPERSONATES": 6
  },
  "weightedShare": {
-  "PARKED": 0.5206,
-  "UNRELATED": 0.2159,
-  "NOWEB": 0.1949,
-  "UNREADABLE": 0.0473,
-  "TARGETS_STUDENTS": 0.0013,
-  "OWN": 0.0194,
-  "IMPERSONATES": 0.0006
+  "PARKED": 0.5131,
+  "UNRELATED": 0.193,
+  "NOWEB": 0.1904,
+  "UNREADABLE": 0.0869,
+  "TARGETS_STUDENTS": 0.0007,
+  "OWN": 0.0151,
+  "IMPERSONATES": 0.0009
  },
  "aimed": {
   "positive": "IMPERSONATES or TARGETS_STUDENTS (page aimed at the school or its students)",
-  "positivesEst": 13.3,
-  "positivesSampled": 3,
+  "positivesEst": 11,
+  "positivesSampled": 11,
   "rows": [
    {
     "method": "Lookalike Lens \"warn first\"",
     "flaggedEst": 665,
-    "precision": 0.02,
+    "precision": 0.0165,
     "recall": 1,
-    "keptSampled": 3
+    "keptSampled": 11
    },
    {
     "method": "Lens \"warn\" + \"keep an eye on\"",
-    "flaggedEst": 2338,
-    "precision": 0.0057,
+    "flaggedEst": 2394,
+    "precision": 0.0046,
     "recall": 1,
-    "keptSampled": 3
+    "keptSampled": 11
    },
    {
     "method": "Baseline A: every registered look-alike",
     "flaggedEst": 6939,
-    "precision": 0.0019,
+    "precision": 0.0016,
     "recall": 1,
-    "keptSampled": 3
+    "keptSampled": 11
    },
    {
     "method": "Baseline B: every look-alike with a mail server",
-    "flaggedEst": 3082,
-    "precision": 0.0029,
-    "recall": 0.667,
-    "keptSampled": 2
+    "flaggedEst": 3274,
+    "precision": 0.0027,
+    "recall": 0.818,
+    "keptSampled": 9
    }
   ]
  },
  "impersonates": {
   "positive": "IMPERSONATES only",
-  "positivesEst": 4.4,
-  "positivesSampled": 1,
+  "positivesEst": 6,
+  "positivesSampled": 6,
   "rows": [
    {
     "method": "Lookalike Lens \"warn first\"",
     "flaggedEst": 665,
-    "precision": 0.0067,
+    "precision": 0.009,
     "recall": 1,
-    "keptSampled": 1
+    "keptSampled": 6
    },
    {
     "method": "Lens \"warn\" + \"keep an eye on\"",
-    "flaggedEst": 2338,
-    "precision": 0.0019,
+    "flaggedEst": 2394,
+    "precision": 0.0025,
     "recall": 1,
-    "keptSampled": 1
+    "keptSampled": 6
    },
    {
     "method": "Baseline A: every registered look-alike",
     "flaggedEst": 6939,
-    "precision": 0.0006,
+    "precision": 0.0009,
     "recall": 1,
-    "keptSampled": 1
+    "keptSampled": 6
    },
    {
     "method": "Baseline B: every look-alike with a mail server",
-    "flaggedEst": 3082,
-    "precision": 0,
-    "recall": 0,
-    "keptSampled": 0
+    "flaggedEst": 3274,
+    "precision": 0.0012,
+    "recall": 0.667,
+    "keptSampled": 4
    }
   ]
  },
  "missedBound": {
-  "otherSampled": 150,
+  "otherSampled": 450,
   "otherPositives": 0,
-  "upper95": 0.0198,
-  "upperNames": 124,
-  "warnPositivesEst": 13.3,
-  "recallLower95": 0.097
+  "upper95": 0.0066,
+  "upperNames": 42,
+  "warnPositivesEst": 11,
+  "recallLower95": 0.209
  },
  "byStratum": {
   "warn": {
-   "PARKED": 79,
-   "UNRELATED": 36,
-   "NOWEB": 22,
-   "UNREADABLE": 8,
-   "TARGETS_STUDENTS": 2,
-   "OWN": 2,
-   "IMPERSONATES": 1
+   "PARKED": 340,
+   "UNRELATED": 154,
+   "NOWEB": 108,
+   "UNREADABLE": 45,
+   "TARGETS_STUDENTS": 5,
+   "OWN": 7,
+   "IMPERSONATES": 6
   },
   "other": {
-   "PARKED": 78,
-   "UNRELATED": 32,
-   "NOWEB": 30,
-   "UNREADABLE": 7,
-   "OWN": 3
+   "PARKED": 231,
+   "UNRELATED": 85,
+   "NOWEB": 87,
+   "UNREADABLE": 40,
+   "OWN": 7
   }
  },
  "freezeCommit": "16941d6"
